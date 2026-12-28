@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Try SatyaCheck’s receipt verifier in your browser using saved Patram 1.5 reads.">
+  <title>Try SatyaCheck · Receipt verification</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="demo.js"></script>
+</head>
+<body>
+<header>
+  <div class="wrap mast">
+    <a href="./" class="brand"><span class="brand-mark" aria-hidden="true">✓</span> SatyaCheck</a>
+    <nav aria-label="Project links">
+      <a href="https://github.com/skbgp/SatyaCheck">Source code</a>
+      <a href="https://youtu.be/jnKhhMrjobc">Watch demo</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <section class="intro">
+    <p class="eyebrow">BharatGen Patram Innovision · Track 3</p>
+    <h1>Which amount would you enter?</h1>
+    <p>Pick a receipt and run the same SatyaCheck verifier we used in the study. Patram’s saved reads are the input. The checks run in your browser.</p>
+  </section>
+  <section aria-labelledby="choose-case">
+    <h2 id="choose-case" class="field-label">Choose a receipt</h2>
+    <div id="choices" class="choices" role="group" aria-labelledby="choose-case"></div>
+    <div class="case-grid">
+      <article class="paper" aria-labelledby="case-name">
+        <div class="paper-heading">
+          <div>
+            <p class="eyebrow" id="case-source"></p>
+            <h2 id="case-name"></h2>
+          </div>
+          <span class="case-id" id="case-id"></span>
+        </div>
+        <div class="receipt-view"><img id="receipt" alt=""><dl id="receipt-fields" hidden></dl></div>
+        <p class="caption" id="receipt-caption"></p>
+      </article>
+      <article class="results" aria-labelledby="run-heading">
+        <div class="results-heading">
+          <div><p class="eyebrow">Patram 1.5 + SatyaCheck</p><h2 id="run-heading">Run the verifier</h2></div>
+          <button type="button" class="primary" id="run">Run case</button>
+        </div>
+        <p id="progress" role="status">The result will show Patram’s first answer, SatyaCheck’s decision and the reference amount.</p>
+        <div id="result" hidden>
+          <div class="comparison" aria-live="polite">
+            <div><span>Patram first read</span><strong id="baseline"></strong><small id="confidence"></small></div>
+            <div><span>SatyaCheck decision</span><strong id="decision"></strong><small id="answer"></small></div>
+            <div><span>Reference</span><strong id="reference"></strong><small id="outcome"></small></div>
+          </div>
+          <p id="finding" class="finding"></p>
+          <details>
+            <summary>Inspect the model reads and token probabilities</summary>
+            <p class="caption">These probabilities describe the next tokens. They do not measure whether the model chose the right field.</p>
+            <ul id="tokens" aria-label="First-read token probabilities"></ul>
+            <p class="field-label">Structured read</p><pre id="structured"></pre>
+            <div id="reread" hidden><p class="field-label">Payment row reread</p><pre id="payment"></pre></div>
+          </details>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="study" aria-labelledby="study-heading">
+    <div class="study-head">
+      <div><h2 id="study-heading">Replay the full study</h2><p>96 WildReceipt pages and 96 fictional Indian receipts. The outcome counts are recomputed from the saved reads.</p></div>
+      <button type="button" id="run-study" class="secondary">Run all 192</button>
+    </div>
+    <p id="study-status" role="status" hidden></p>
+    <div id="study-result" class="table-wrap" hidden>
+      <table>
+        <caption>Silent errors and accuracy among accepted answers</caption>
+        <thead><tr><th scope="col">Test set</th><th scope="col">Patram errors</th><th scope="col">SatyaCheck errors</th><th scope="col">Accepted accuracy</th><th scope="col">Sent to review</th></tr></thead>
+        <tbody id="study-rows"></tbody>
+      </table>
+    </div>
+  </section>
+  <footer><a href="https://github.com/skbgp/SatyaCheck/blob/main/SatyaCheck-Track3.pdf">Read the two-page write-up</a><span>Saved Patram reads from two Kaggle T4 GPUs. New images require a model run.</span></footer>
+</main>
+</body>
+</html>
