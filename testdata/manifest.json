@@ -1,0 +1,4418 @@
+[
+  {
+    "index": 0,
+    "id": "WR-test-0256",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_2/0/6cdc7ec61f7416b0321019dcacf805a5120653ea.jpeg",
+    "condition": "public",
+    "label": "3.70",
+    "pixels": "05cb254d089c4a5fb3a96d10c8530f8e24008fcfda124db3a8742fb2172ecc65",
+    "sha256": "ae452e7c549cca9b8c8debe2e0146d9496b6f5b6c324fad93f904a567d367696",
+    "distance": 77,
+    "source_row": 256
+  },
+  {
+    "index": 1,
+    "id": "WR-test-0033",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_50/19/4e3c557a27f9c4b0406b562d0b7760c740a602e6.jpeg",
+    "condition": "public",
+    "label": "0.00",
+    "pixels": "b594ff4650d644bc25f67518bb3ed722ab01d7720b2bbf47bfa99e7a4cf55baa",
+    "sha256": "05d92427c5b23cbd9b2554080b091ac8deea88a5859a7c74de6d72f83743668b",
+    "distance": 91,
+    "source_row": 33
+  },
+  {
+    "index": 2,
+    "id": "WR-test-0435",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_4/0/e7d1a689a98a34874f53c3c531318665b6a8a6c8.jpeg",
+    "condition": "public",
+    "label": "3.03",
+    "pixels": "bad46680eda436d11fbb4aa23a48df8772d14a0cfa408d4ab50012991e604f66",
+    "sha256": "de8d76b88786baa9669d340a1529da307e82f14888da7f94533db2d1124404ac",
+    "distance": 68,
+    "source_row": 435
+  },
+  {
+    "index": 3,
+    "id": "WR-test-0060",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_43/17/4094.jpeg",
+    "condition": "public",
+    "label": "9.05",
+    "pixels": "27c1263313f6c2ea70f8b458f0247b05fef4d832c61f2f0a039c5cd9e148e2db",
+    "sha256": "2e5c9216a65e1356f21cdb65632b0be815039c523a67a3d7bc2ddb64437fa664",
+    "distance": 65,
+    "source_row": 60
+  },
+  {
+    "index": 4,
+    "id": "WR-test-0449",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_64/3/d58cebe5562a5d957488dabc70597dfa187f3136.jpeg",
+    "condition": "public",
+    "label": "$64.20",
+    "pixels": "e9abf06064c292754d3320dbf23c23b53173d72a8475ff78cdcc44e1dcc5dfaf",
+    "sha256": "911b30d8394fa93ffb6caeda0d48c5e9efef0ce01e3503a4a67e14932474d6a8",
+    "distance": 79,
+    "source_row": 449
+  },
+  {
+    "index": 5,
+    "id": "WR-test-0194",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_6/1/3247.jpeg",
+    "condition": "public",
+    "label": "2.07",
+    "pixels": "88e8fdf7fc9cb8c230fb784b2a778f2862473e0a9064c8d990cbe815e90b27eb",
+    "sha256": "5f1f77b075f0eaa49e789387f08b78a68c096e3b0c4622812c36b22bc3269e98",
+    "distance": 95,
+    "source_row": 194
+  },
+  {
+    "index": 6,
+    "id": "WR-test-0463",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_52/19/90008d9f920787ad29becb80db26be4fa7512e3a.jpeg",
+    "condition": "public",
+    "label": "$76.04",
+    "pixels": "e590bc5e29e1c7b6f04190ec7741242e6736393f1163c79c315883aa42f2f3e2",
+    "sha256": "6124e96690b471a48aacc8ae214ecebe5f671a39b85fcb6ea68c3e4d391f3e23",
+    "distance": 75,
+    "source_row": 463
+  },
+  {
+    "index": 7,
+    "id": "WR-test-0277",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_83/8/0bac2b0f9f7af4742ac3400fecb9f9185ebb310c.jpeg",
+    "condition": "public",
+    "label": "$99.82",
+    "pixels": "a6773c718a61125d8950c1031a14599415642bd466398b4b82bec67f4c65ea55",
+    "sha256": "aee59dbe7ef8a850aad2bd4e90f9ee5050c2454a3f5a62a24a06514ae4167ff3",
+    "distance": 75,
+    "source_row": 277
+  },
+  {
+    "index": 8,
+    "id": "WR-test-0447",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_52/19/89ac29dbd20a93ca40d58942b23f86a7d11e2631.jpeg",
+    "condition": "public",
+    "label": "$42.99",
+    "pixels": "eaba1a1931cb33f5e3bc99e21fce00b47cd1aeac433b7fe1812002db31505a87",
+    "sha256": "3a59ca2e59b6495b72c0eb7568485de8b984c0117efa7576ae772e92deaf6f4e",
+    "distance": 88,
+    "source_row": 447
+  },
+  {
+    "index": 9,
+    "id": "WR-test-0341",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_79/7/3456.jpeg",
+    "condition": "public",
+    "label": "14.20",
+    "pixels": "ac4e5d2c7c552d8ee3b43d35ce3613be51ab59863f444474309de98331f486fc",
+    "sha256": "23d21602d8b5bd407e6390ff42fd88eff9170ae3f2cfd9f0a7a12cf45d73bba9",
+    "distance": 67,
+    "source_row": 341
+  },
+  {
+    "index": 10,
+    "id": "WR-test-0385",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_81/7/80f528c2eddb37138ac7dbe8b857b6c658a57830.jpeg",
+    "condition": "public",
+    "label": "10.30",
+    "pixels": "7ffe9e58bf21d061a70ffa1dc0b984074c1a2c30cd81c7b08da95f3e72c69c1f",
+    "sha256": "843e9076b3cd8c10f81119bfba803f1889c595a4366ba91307a211dfe8445bed",
+    "distance": 76,
+    "source_row": 385
+  },
+  {
+    "index": 11,
+    "id": "WR-test-0245",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_44/17/c8cfb8b4d248600ed1dc9d7bd8cc2d4f73f87812.jpeg",
+    "condition": "public",
+    "label": "313.50",
+    "pixels": "cf8dc0f29632691171f886265895b05d649cd8e08e2b3da55fc59c7a33af0c08",
+    "sha256": "b1ab1e37dc239a74546aaf98d62b17d434055e188b44cc2a7f884deecefd54e6",
+    "distance": 81,
+    "source_row": 245
+  },
+  {
+    "index": 12,
+    "id": "WR-test-0376",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_75/6/525595db8efd2eedb4f8827e007a18629129b305.jpeg",
+    "condition": "public",
+    "label": "17.88",
+    "pixels": "c98c6bd8812578537ed09dbe5e9807eaf5ba747e617f617f1a36106c80cb5bfa",
+    "sha256": "3598b161099480f450265505e0edfca62f9b1946c516eb5f02a46a9e80542913",
+    "distance": 85,
+    "source_row": 376
+  },
+  {
+    "index": 13,
+    "id": "WR-test-0331",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_9/1/a43852905f43c1a8e02fff45e3a0d55fad0c5c1d.jpeg",
+    "condition": "public",
+    "label": "64.15",
+    "pixels": "7e166afe1e0db178175a96e8b07c0681280b1f74bf1ae07b5c4dc710afb0f878",
+    "sha256": "9033cf0fc25887c8428ea0976f99079cc87d8db45199bb7f8f00a93843d59bf6",
+    "distance": 86,
+    "source_row": 331
+  },
+  {
+    "index": 14,
+    "id": "WR-test-0297",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_10/10/410eef3d8c056ac2eac34df6f3bf5b241d20bfbf.jpeg",
+    "condition": "public",
+    "label": "152.00",
+    "pixels": "f671c9ef86f63cc08f95d38a9cc88eeb44bd37e4525eeb93289008ad68ad7eb6",
+    "sha256": "4d451528fed9f85dd3415d352bd68a74a4364abbe3f6501e140b03e7c4c3f3d5",
+    "distance": 81,
+    "source_row": 297
+  },
+  {
+    "index": 15,
+    "id": "WR-test-0246",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_67/4/9827509c565c657db529db73a891116345d6fc96.jpeg",
+    "condition": "public",
+    "label": "9.16",
+    "pixels": "1834bcbe2d7cf97888ea55303809458c7a2e85cbecf6f844ae0ca1db94a6fece",
+    "sha256": "8e6321c2ad8b172f0d5b8cf393bbd54ce3ff77cd4acabab012400c82b3d3905b",
+    "distance": 76,
+    "source_row": 246
+  },
+  {
+    "index": 16,
+    "id": "WR-test-0347",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_91/9/c6e5ea8e90fc7304523ce01cf2e0d6f3bb9a52ae.jpeg",
+    "condition": "public",
+    "label": "$10.70",
+    "pixels": "3c0f504dd0202e46e6f3a04b1776b3001444258adf054f106ec5e34505b537d7",
+    "sha256": "16479fbcdca6aa2e1ddabf57f48733cda4e611ecffb31ddef199659618dc2436",
+    "distance": 78,
+    "source_row": 347
+  },
+  {
+    "index": 17,
+    "id": "WR-test-0116",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_80/7/4a4e9f21c12280ec4474eeed4486c238a0bc3d24.jpeg",
+    "condition": "public",
+    "label": "$65.36",
+    "pixels": "0ae1795e26e080259e9cf4ab849023bd20ee56e632e08a74efa5d6257ec64167",
+    "sha256": "7047ec0a95e688346f5fb7ed4c3741c079cc43003853b1e4900a518e56d9643d",
+    "distance": 71,
+    "source_row": 116
+  },
+  {
+    "index": 18,
+    "id": "WR-test-0346",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_90/9/980.jpeg",
+    "condition": "public",
+    "label": "$12.50",
+    "pixels": "98fd5bdb1f9fd964283a797488fc0f2c394b72eed2d816c90490e8f2419d810c",
+    "sha256": "fef967d773bd9a2391a82beadc1e5b50d05d0ad11ea58c91740ac0d17b971e16",
+    "distance": 67,
+    "source_row": 346
+  },
+  {
+    "index": 19,
+    "id": "WR-test-0032",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_82/7/e25a6d8b772f170657026c8c80acf9a2f8640b66.jpeg",
+    "condition": "public",
+    "label": "$42.95",
+    "pixels": "52d02f7328b56a31b59b91bacee86f2e7adcad8c04ccf0e108336da2eac74327",
+    "sha256": "245b00428e02e1b1264e5e864e8f6d0e62df92dfe711285e8777b05c776bce95",
+    "distance": 63,
+    "source_row": 32
+  },
+  {
+    "index": 20,
+    "id": "WR-test-0379",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_82/7/c933db41255f25dc35f8d8d0a4355619d1ef1373.jpeg",
+    "condition": "public",
+    "label": "117.00",
+    "pixels": "ce4da6012644661a167f8f267e249247a2b19664b3ad279462abf60397bcb44c",
+    "sha256": "9e9a157091aaa09734d993581a15b282c5aa6f8a99213094d0dd32aa85ee56fc",
+    "distance": 88,
+    "source_row": 379
+  },
+  {
+    "index": 21,
+    "id": "WR-test-0423",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_80/7/5edc0cd8c2c8232e160f4852219ce9f5766976e4.jpeg",
+    "condition": "public",
+    "label": "2424.39",
+    "pixels": "c11d464de61a06d886467fb2b0fd8647ec7b4a02dbbafb915b362e55960f505a",
+    "sha256": "9af6f2605f36ad60570e64c0d81d4dc2e220f478e5595ea3f8d1403c851c1625",
+    "distance": 80,
+    "source_row": 423
+  },
+  {
+    "index": 22,
+    "id": "WR-test-0321",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_59/20/a7678db5da5a2e695d5de4a6603512f9dec25f90.jpeg",
+    "condition": "public",
+    "label": "$11.65",
+    "pixels": "c55afa8a32900e51a9add9219ced444657ceed1bcd89ec63a64a48f415183cc8",
+    "sha256": "3c01d16d1a85ca96faa4ca212bd68b6befe327efbd055ee10a28897f68e1e33b",
+    "distance": 75,
+    "source_row": 321
+  },
+  {
+    "index": 23,
+    "id": "WR-test-0299",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_28/14/538cc1efed07d9dfb899eed5388897fc5ce63fb0.jpeg",
+    "condition": "public",
+    "label": "42.00",
+    "pixels": "60a356950b5716667e58febb4ec530e82bae6e3f6d6265e517200831840d9d3d",
+    "sha256": "edd28e48dc9f27d9398c35a8a869d7794430013490c254d5a8fa6a1dcde0b22c",
+    "distance": 72,
+    "source_row": 299
+  },
+  {
+    "index": 24,
+    "id": "WR-test-0424",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_72/5/a7604a3efca6e79014e7d8eb232932a50989daa1.jpeg",
+    "condition": "public",
+    "label": "RM25.85",
+    "pixels": "ba4e8a5c7a73013735ee4c400dc17e668ebb3711524048d71dfa9f4000c52d7b",
+    "sha256": "355e6b0214cb615bc81720445a648a2bbe62f0d69219b64b366af057623f2418",
+    "distance": 73,
+    "source_row": 424
+  },
+  {
+    "index": 25,
+    "id": "WR-test-0412",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_13/10/d5fb9ab3681a6cf46ddedb238b0f36607233c4dc.jpeg",
+    "condition": "public",
+    "label": "$16.24",
+    "pixels": "8d72cc23987140a6dd8175ab3b0eab879cbe1f864e26d1910a64c4be59149526",
+    "sha256": "b5ace4d74276340cbb96643f39782d654a94c52f19f1fbb7dbff2a0f1969f809",
+    "distance": 73,
+    "source_row": 412
+  },
+  {
+    "index": 26,
+    "id": "WR-test-0015",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_83/7/f297cb70cc2f3cb67dc9fed74da1634ebfa2036b.jpeg",
+    "condition": "public",
+    "label": "113.35",
+    "pixels": "46206d558ea2783551cb69a195439bfebc1f23ecfcf19a9aa537d341f13f2804",
+    "sha256": "512614e03f37f080043ff4270a427bf88e980f7e158bdf734919affab331a5d8",
+    "distance": 87,
+    "source_row": 15
+  },
+  {
+    "index": 27,
+    "id": "WR-test-0429",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_5/1/0467c231f75a4ac329d84820f3d07bad86ead465.jpeg",
+    "condition": "public",
+    "label": "$34.50",
+    "pixels": "df741ef8ecb2d9b80697b3c5c59fd1bf36127ae78b8a51343837feb30cdf8966",
+    "sha256": "58120dad9262b591274ea1d3fce778c85512014d43d54a375a3917f6d79c9c6b",
+    "distance": 63,
+    "source_row": 429
+  },
+  {
+    "index": 28,
+    "id": "WR-test-0047",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_87/8/e6e905ac976a4c241b24b00326f8fb88b31a88a3.jpeg",
+    "condition": "public",
+    "label": "$12.36",
+    "pixels": "498519a7c0d633bbd05652db2b9dea7fa2d239ef454df98c9355055cc0284efd",
+    "sha256": "7291ccac3217c7cfa9ee7d568c42d1e029b9b878b04d75b44632efaa1c49611d",
+    "distance": 87,
+    "source_row": 47
+  },
+  {
+    "index": 29,
+    "id": "WR-test-0338",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_30/14/917a6b46f8c0e4d6b774d7c0544ffb56e15b1abd.jpeg",
+    "condition": "public",
+    "label": "RM32.60",
+    "pixels": "09d05835a8aeca8c4bfce4ad6eef4065982ba540737ae1cb75540388b151bf37",
+    "sha256": "957c9e5d9bb4f4d6cc3f0c637966f061a707c81bb4ca8c9d78ccdedc4ddaa277",
+    "distance": 72,
+    "source_row": 338
+  },
+  {
+    "index": 30,
+    "id": "WR-test-0125",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_69/5/0f0a1a67bf9abb2cdd549d276b32f49307f9b79e.jpeg",
+    "condition": "public",
+    "label": "95.35",
+    "pixels": "4121c914fcf2bce1afb3a1dc17a93da889869ac9d58fa1d60918e77268bd8ad7",
+    "sha256": "12cac98735daf8e5e1a90a60359c7d2d907f1c6c8a5c2f5f1290a46444add4ac",
+    "distance": 86,
+    "source_row": 125
+  },
+  {
+    "index": 31,
+    "id": "WR-test-0088",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_76/6/894cf1d1f0f6a2d69df1b4be606ed1deb0e905a5.jpeg",
+    "condition": "public",
+    "label": "$16.52",
+    "pixels": "31dcac986f1cec179f7c8e516046e448aa45debcb291e13657ec78e16a44fda0",
+    "sha256": "a734497b0dee7b787e7094b28625818e2dc98c9b2f7acc43ee20dd26ffe7e281",
+    "distance": 69,
+    "source_row": 88
+  },
+  {
+    "index": 32,
+    "id": "WR-test-0391",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_56/2/ca875b9e3c00c8000e9c7837f4cedcc09fbb1416.jpeg",
+    "condition": "public",
+    "label": "$17.90",
+    "pixels": "2abe8079e78a8c7f8a6659a6cd216eef84fc5b8cd6f39d4bf2d38a744adeb084",
+    "sha256": "fe4d0886a7952a75e36fa1ce07a6b0a1878f031f4b1e63467fa3ae9cef6b985b",
+    "distance": 70,
+    "source_row": 391
+  },
+  {
+    "index": 33,
+    "id": "WR-test-0383",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_77/6/effbb4aa99082ef0034ee376eda6929974358484.jpeg",
+    "condition": "public",
+    "label": "$35.50",
+    "pixels": "acf8c6fd7410c0bc933612ef50e88d23f92955d0e9d634fc0090ee78a0efe232",
+    "sha256": "fe94a3c9747120242f01c9f6cfd2c1e849186c52021c32298d79e178c0c66bac",
+    "distance": 73,
+    "source_row": 383
+  },
+  {
+    "index": 34,
+    "id": "WR-test-0466",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_48/18/9fe91f986d372f7bc15d100121fbeb3c0b907d64.jpeg",
+    "condition": "public",
+    "label": "$36.53",
+    "pixels": "c21d08b52da990919e0da05b8d923d4543c85757b8ae6c812fc980cd168cde2b",
+    "sha256": "5c4bf14acc07ec7e5af961c7539525e465d5cef55abb66e118e29bbee2932e5c",
+    "distance": 84,
+    "source_row": 466
+  },
+  {
+    "index": 35,
+    "id": "WR-test-0370",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_33/15/4f449bf99b3d1a2fd7b7a276236584986117f796.jpeg",
+    "condition": "public",
+    "label": "5.74",
+    "pixels": "8698a2a42b8015a840e4d5acc2c243825f8e39d39d61f34e9ed1db8a19472076",
+    "sha256": "823ef47e59738fca8daab40364f6ac32b4cbf9caff50733a130f36912852df3b",
+    "distance": 83,
+    "source_row": 370
+  },
+  {
+    "index": 36,
+    "id": "WR-test-0409",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_64/4/08b03fdd81c76a75880eb94b790e8fcf669ccd74.jpeg",
+    "condition": "public",
+    "label": "37.71",
+    "pixels": "c0d6bcafabedb142060b30e9193a0b493e6ec883cc45a66e2be667b2874ba0f7",
+    "sha256": "6a3a878aac461b4d60081ccacaf181a0f6b3b2f3676db9e5649f18fea6da3ddc",
+    "distance": 75,
+    "source_row": 409
+  },
+  {
+    "index": 37,
+    "id": "WR-test-0023",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_28/14/3823.jpeg",
+    "condition": "public",
+    "label": "20.90",
+    "pixels": "2235dff59b234bb021bab46a1aed390134849ef4f5d2e287832dc4467509b22d",
+    "sha256": "21f9c5e7fd7670f017438ae679a5ece161b4d54cb82f519c55ff11a622d5ddd1",
+    "distance": 82,
+    "source_row": 23
+  },
+  {
+    "index": 38,
+    "id": "WR-test-0064",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_31/14/e40d1384e2ba74d6bd165bf2a1a59dfbe6fd8e3c.jpeg",
+    "condition": "public",
+    "label": "$3.81",
+    "pixels": "2c19a928fd6b4a6b7d8b31f82246e11ea92466e6b8686fa01d5d3cb90e4826f7",
+    "sha256": "a320cec233913be66f153cb3a1ef4b3cd26970d35374676185700f2ef0950f93",
+    "distance": 85,
+    "source_row": 64
+  },
+  {
+    "index": 39,
+    "id": "WR-test-0092",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_10/10/0a8077a5c56521c8b0c207c50678898cf855719c.jpeg",
+    "condition": "public",
+    "label": "$30,473.00",
+    "pixels": "9310bc8be0fb128bf8cf588f269379df6f1bf3b40ca0e258ffaa2365ca58a3c3",
+    "sha256": "df9ce8abed8c5ece4d68e0c936fff9f5dbd8a2239c0e5ade4620438480b683e3",
+    "distance": 72,
+    "source_row": 92
+  },
+  {
+    "index": 40,
+    "id": "WR-test-0184",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_82/7/b536e431ea32260b9373772171a431deb72b295f.jpeg",
+    "condition": "public",
+    "label": "$30.21",
+    "pixels": "e8d57345dd81a84aca4c9f6ab11572cb735bca84ea0423618e5cc4f74cc3ecd1",
+    "sha256": "744f9f4302e4cc16218cc0bb83f550cadc4f5db7a806d3f7c993b7434a3d6fe7",
+    "distance": 76,
+    "source_row": 184
+  },
+  {
+    "index": 41,
+    "id": "WR-test-0028",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_15/11/5dfb4facc4fa64bd1261945c0da97518f75792a6.jpeg",
+    "condition": "public",
+    "label": "66.18",
+    "pixels": "b819c51feec87f6e6f68c7a5432d8f155e06becf50ead23c946e3358e63fabca",
+    "sha256": "a0512b27e6e3b1c29c2ec8f01495109ecda40a00a9e020d1f44fdfcd4b8e080c",
+    "distance": 67,
+    "source_row": 28
+  },
+  {
+    "index": 42,
+    "id": "WR-test-0470",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_56/2/e9c310f0b1fa229d84c91bfbf71917a02bcc4b2a.jpeg",
+    "condition": "public",
+    "label": "29.90",
+    "pixels": "b89886b1d0663650c06f7435de3dc312c4ba37a5faf4d4993a2d9e03be351036",
+    "sha256": "067d82a3f1cadf4db76f7a71099dc335d678fa1f37299bebf44de3e253620cd7",
+    "distance": 85,
+    "source_row": 470
+  },
+  {
+    "index": 43,
+    "id": "WR-test-0420",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_50/19/45331a50ae6d011bed8f6546ec07835a91e88603.jpeg",
+    "condition": "public",
+    "label": "356.0",
+    "pixels": "84dac2c10dc1730beb7dcdee74e7c849b9c39a3ef37dffc0e880cb39774b91e1",
+    "sha256": "a1efd23b89193d05d3f3689b648e056e9fbe53e32e61864ef6aa70b6044647c5",
+    "distance": 69,
+    "source_row": 420
+  },
+  {
+    "index": 44,
+    "id": "WR-test-0222",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_62/3/4237dd949927d1d3a386869a419476bd5a1028e9.jpeg",
+    "condition": "public",
+    "label": "$4.40",
+    "pixels": "84bc8335387a88bcf719083ecc2a606023c853028f86cd34a91d4727cd70eb36",
+    "sha256": "b1118f0c4e3358841582eda1e4b8cb2e23a45e959e6357426a55380042ecf063",
+    "distance": 80,
+    "source_row": 222
+  },
+  {
+    "index": 45,
+    "id": "WR-test-0343",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_28/14/473c2faa36aa8087dc225b2d59c5be81aa7620c1.jpeg",
+    "condition": "public",
+    "label": "46.80",
+    "pixels": "aa145ed116d9a6b4bfac75b39e4f5a2fc7642fbadc88a310b8ad3798079868f7",
+    "sha256": "a442a4a3730c38f5e82d4c9f75bbcd24acc43d6ea83f384724c495fb697ff011",
+    "distance": 72,
+    "source_row": 343
+  },
+  {
+    "index": 46,
+    "id": "WR-test-0020",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_88/9/1064992b525a4f16793f30515f4ef730e56989cb.jpeg",
+    "condition": "public",
+    "label": "$26.09",
+    "pixels": "b24ff5900e717210d0825b19a4d48a641f68f6923569abd1674346727cf95802",
+    "sha256": "280f28079c8a1b1947eee2f29631ab96403174611383b0975d6315bd498206b0",
+    "distance": 84,
+    "source_row": 20
+  },
+  {
+    "index": 47,
+    "id": "WR-test-0229",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_46/18/369b3314ed3fb47ff4c41ed2736e925113959be8.jpeg",
+    "condition": "public",
+    "label": "$25.71",
+    "pixels": "f04eba4bb5e258640e1b5a085dc839aa77a0e93a6a4d5416a5c40b113ffeed89",
+    "sha256": "9111f6052c2c90276ae9b7e8f9e36d6866f22f313701b357fe8d763be2fcd4da",
+    "distance": 70,
+    "source_row": 229
+  },
+  {
+    "index": 48,
+    "id": "WR-test-0427",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_8/1/68bad41ce0ac6625d514b01a2742517b62ff85d4.jpeg",
+    "condition": "public",
+    "label": "$34.50",
+    "pixels": "db34bee1d6317874862040b699ac847d8d82de3add1a466b5b4899bc69fb65e0",
+    "sha256": "9d942f28aab8c7276991427110cc50b14fb1061101126705fb8536e7b26d2685",
+    "distance": 90,
+    "source_row": 427
+  },
+  {
+    "index": 49,
+    "id": "WR-test-0258",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_5/1/0e81f49e920b415e87bb5963ef57b02f984cd233.jpeg",
+    "condition": "public",
+    "label": "$14.00",
+    "pixels": "09e78a4ba88adfcc7175fa9986e46928e58456fbd46dbfb764c3b42b7a570c8b",
+    "sha256": "82c7325322fb7b329bdbbb1237dabef24391abb945c399182d1a1aab1911f228",
+    "distance": 87,
+    "source_row": 258
+  },
+  {
+    "index": 50,
+    "id": "WR-test-0078",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_27/14/1d890038368f4ec51db2cc4005c69bc9c53747b0.jpeg",
+    "condition": "public",
+    "label": "$169.00",
+    "pixels": "0d435e179ecb44579a95a1c145ad26fe0664d6ea0b8d0a113df8f97b033a1cf9",
+    "sha256": "fea110dac18e8b2bb0f662d46c9bd340381c5f8f239e4ab9315601a266bd18b8",
+    "distance": 79,
+    "source_row": 78
+  },
+  {
+    "index": 51,
+    "id": "WR-test-0089",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_86/8/b12c2dbf1e0ce0c58a7d78752df8b270b012d3d8.jpeg",
+    "condition": "public",
+    "label": "305.00",
+    "pixels": "c4d72852772a4895d6fc5d048aa68cf5d90b262424eadd8b37b0fcc952ce6969",
+    "sha256": "09886526fe6fbedb39a00e54d8e591474ce09bee9e0a6f7ce99a3fa6c3a465c4",
+    "distance": 76,
+    "source_row": 89
+  },
+  {
+    "index": 52,
+    "id": "WR-test-0161",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_16/11/a30390748717cb33ad1a3154efc49e63fe02d7b4.jpeg",
+    "condition": "public",
+    "label": "$2.00",
+    "pixels": "16b10fa27006421db0af1cad1b139ca0313c96d5d58e6629df5e45871e024d87",
+    "sha256": "45a4a8452e1a2e795d0094525add042baa07559855bdfae610a88f0d290c4c38",
+    "distance": 73,
+    "source_row": 161
+  },
+  {
+    "index": 53,
+    "id": "WR-test-0398",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_74/6/0e1efc8ffacd7f6fb730796bc04b355f9095a0de.jpeg",
+    "condition": "public",
+    "label": "$14.00",
+    "pixels": "794d38ef9e47e000cdb98c69596c952741b808ac4b7685581940c91ada002afd",
+    "sha256": "5fd948f9d524de71981b2ab924053b7f6769952fbe3d2a252ab87d869fc42e71",
+    "distance": 92,
+    "source_row": 398
+  },
+  {
+    "index": 54,
+    "id": "WR-test-0178",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_73/5/f54ee2a67096869ca5c5d73244247eea2608f4e3.jpeg",
+    "condition": "public",
+    "label": "6325.00",
+    "pixels": "8f7f738bf1a75eb3edb65323c755e416dcc2fcc397049aae3581bceb85d91370",
+    "sha256": "67e6f824d86fe50b68069135d36f68f159e8421da6859c6db11453991563b53d",
+    "distance": 90,
+    "source_row": 178
+  },
+  {
+    "index": 55,
+    "id": "WR-test-0255",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_52/19/d224ea986b4fe7431a35ab35acaae461389b39c2.jpeg",
+    "condition": "public",
+    "label": "27.02",
+    "pixels": "fd82275866854db29f08bd3ae62a9288b4223c83b84007f0eb94ff0f62ccc5b1",
+    "sha256": "3753a129816be369ac13d7eaa2c0d06e8028ef1769f33c57d553385918b7d01a",
+    "distance": 83,
+    "source_row": 255
+  },
+  {
+    "index": 56,
+    "id": "WR-test-0136",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_61/3/25ceaee9d29a816b93cecf8765ac6af8fdf3cdf6.jpeg",
+    "condition": "public",
+    "label": "114.95",
+    "pixels": "872fd64d9af98b58d8f24bb2fe83cd7072a67dfa88e9bc59b5a3294c56b197d3",
+    "sha256": "d704e1fff8772c577ad221807ff7e599c9e327572c2a143c231e9b264e3590f5",
+    "distance": 93,
+    "source_row": 136
+  },
+  {
+    "index": 57,
+    "id": "WR-test-0056",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_62/3/36191c347fc74ff424876cad1bdb3f44f60e55e2.jpeg",
+    "condition": "public",
+    "label": "$50.00",
+    "pixels": "66c12c3daaabd3f11b61f489cb87d2599ae8561252a107b7b26624affd2997e7",
+    "sha256": "ecdc9ed6897fdda5c0a18cca5b42e2eca4400d19c4106e82583a2708938045cc",
+    "distance": 82,
+    "source_row": 56
+  },
+  {
+    "index": 58,
+    "id": "WR-test-0131",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_62/3/296f42bfafc1219f27591fed66cf78db02700e89.jpeg",
+    "condition": "public",
+    "label": "58.95",
+    "pixels": "a826c889f2e43a257b70671ba045815bbc3349cf769c15103c9e8aa647044be4",
+    "sha256": "5100bec856f4db160986f43ac43fa1df6b9bfb4f8e85283f1bb7465548e4d7d1",
+    "distance": 86,
+    "source_row": 131
+  },
+  {
+    "index": 59,
+    "id": "WR-test-0166",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_13/10/af3b42e3a99c860e403a17b494b1a4ee764a23c9.jpeg",
+    "condition": "public",
+    "label": "1360.00",
+    "pixels": "238bdd45082678f3b5befacc63879b24d77f042b40738a8bce4a33d97feeb0dd",
+    "sha256": "612dc821383bfffdcd6c2d3651881d7b5ebe02db572a222eb8cf4e13d60acc41",
+    "distance": 70,
+    "source_row": 166
+  },
+  {
+    "index": 60,
+    "id": "WR-test-0108",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_65/4/4c8ba0750fea3147d457bd77fb52d43e6f9cab6e.jpeg",
+    "condition": "public",
+    "label": "2.20",
+    "pixels": "9e459601851515219d74fc9fa3db15a4becfffeae3a579fb205be32d95fde62a",
+    "sha256": "af6a17165c8bc44f48a18cbf88041a414720dfe61741183ed88796183ea0511e",
+    "distance": 83,
+    "source_row": 108
+  },
+  {
+    "index": 61,
+    "id": "WR-test-0046",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_36/15/f7a60a9b2fc22af4848518aa27fc23c5b26f7be2.jpeg",
+    "condition": "public",
+    "label": "$97.71",
+    "pixels": "d1e75c94e68e0d739e8ccf13448d37b65a3e33bb0d38ff07feff172130e50834",
+    "sha256": "ac43e74387ea5cefa5c6588464e5ed04d5b521aa9eddc6c3bf58d47227c2d49d",
+    "distance": 84,
+    "source_row": 46
+  },
+  {
+    "index": 62,
+    "id": "WR-test-0142",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_70/5/3453.jpeg",
+    "condition": "public",
+    "label": "54.73",
+    "pixels": "c0d26cb683334292c1675bb1e320e52cdd876fbf294e1c985bf052def89568ea",
+    "sha256": "469a7a3337af3759e9e1b6fcaf2196429b7a1e33071e94314bcca4e6dcae4f5e",
+    "distance": 85,
+    "source_row": 142
+  },
+  {
+    "index": 63,
+    "id": "WR-test-0083",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_32/15/0b68821f16ae341370f9edc7a11151cbf6ed4f4a.jpeg",
+    "condition": "public",
+    "label": "10.00",
+    "pixels": "9a2526b5918c6641346f02b3e3e63aebce6d6904bc4b0da7f5c8a671c7efdee6",
+    "sha256": "66a57d53daf3a97be8da0c63f3cb1eb770a63ce9b473a4322287a997a3b8a4b2",
+    "distance": 53,
+    "source_row": 83
+  },
+  {
+    "index": 64,
+    "id": "WR-test-0002",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_47/18/65a4ed47a1e9a4586853579c597d2d0d531e6813.jpeg",
+    "condition": "public",
+    "label": "$6.69",
+    "pixels": "e5c5c6d08f1402c5a543c69716c88389da438acba9a8da3a91f60652f5c128a5",
+    "sha256": "9e5d6108020e8dd509c9e6440ba4eac69cda1ca6315b5f0b07e28af970c1a183",
+    "distance": 79,
+    "source_row": 2
+  },
+  {
+    "index": 65,
+    "id": "WR-test-0328",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_33/15/344eec2139642f7220ce55dd6eef322c2db4d86e.jpeg",
+    "condition": "public",
+    "label": "85.22",
+    "pixels": "e5e6d55985ebd41ca2f6c4e36baac60baefc1d335b4fca72185fda97c0371abf",
+    "sha256": "b04a69f4ff24a0fa3239e1fc42facafb6f2cd57ff1078355c12473c360588806",
+    "distance": 68,
+    "source_row": 328
+  },
+  {
+    "index": 66,
+    "id": "WR-test-0254",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_55/2/7553e2292c1263961467cd55c35ef3a06092d92d.jpeg",
+    "condition": "public",
+    "label": "59.00",
+    "pixels": "7418451ae1312c0f7b16453523966728f62de252d57888da41b7c9a346da3223",
+    "sha256": "77b15160c391307ba3040bb93c2c83d5f5d72a557d7155b4bc9a80a9192fa12e",
+    "distance": 88,
+    "source_row": 254
+  },
+  {
+    "index": 67,
+    "id": "WR-test-0030",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_76/6/7d1649106a3aba27e58a1dc5e10d1c6da987a9ca.jpeg",
+    "condition": "public",
+    "label": "26.77",
+    "pixels": "378b5233d9b2d6b44960c324df9e0e3b79b2f759c5e3e02dd2a8e11456483725",
+    "sha256": "17f31896b6a20414a405e674b01af1107d05bc98370707710c32dc8d16b1d86f",
+    "distance": 58,
+    "source_row": 30
+  },
+  {
+    "index": 68,
+    "id": "WR-test-0305",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_1/0/242c854b37808700f53d8a6b787f6748c59c17fe.jpeg",
+    "condition": "public",
+    "label": "19.50",
+    "pixels": "5ddc484455df69ccde94aa0d0eeeb7fa1084963af7c20cdf4623a2b70d43d988",
+    "sha256": "e1e7fa2946c5b944c197eeb9acad5b1ccfd9cce53b83ad133dce388b60f8b143",
+    "distance": 93,
+    "source_row": 305
+  },
+  {
+    "index": 69,
+    "id": "WR-test-0158",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_75/6/66e4a47f8f62134a9f148d9782c8d4ae51229b94.jpeg",
+    "condition": "public",
+    "label": "$119.88",
+    "pixels": "478edd5e030886d4d4471e8e0f5044d0ad5134184ff70859f7532042e9e216b5",
+    "sha256": "d8ebfb133c27dbe80bada075c1057be5015817ca6b7ea20a8330a88b62d01353",
+    "distance": 69,
+    "source_row": 158
+  },
+  {
+    "index": 70,
+    "id": "WR-test-0295",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_1/0/497b77e644d91380c1753641f7802d5a671ac561.jpeg",
+    "condition": "public",
+    "label": "16.10",
+    "pixels": "02d0efd09a9a1629d3d5a97a8c988c9228904c5dafc554e924c0dcc20f8f5ba1",
+    "sha256": "e78d0d07b7da7c7fa41189fef35644e3ed09c8c33486469bdb28acfa76408f33",
+    "distance": 88,
+    "source_row": 295
+  },
+  {
+    "index": 71,
+    "id": "WR-test-0318",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_57/20/06025ebe4a88efac3a26630365b2b433fd8df78b.jpeg",
+    "condition": "public",
+    "label": "59.80",
+    "pixels": "ed6126e7c92abab6e4053e749d00560a1540119874d3b2a80bacdec5dd3c11ec",
+    "sha256": "2f14481a02a67184e9b0dfa058078e8625eb79959fecf16dac6aa2cd5b7ed32b",
+    "distance": 74,
+    "source_row": 318
+  },
+  {
+    "index": 72,
+    "id": "WR-test-0107",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_19/12/650dd1d128aa5af24639bbaaaad4873e3889f067.jpeg",
+    "condition": "public",
+    "label": "5.78",
+    "pixels": "e57732cb004ab77ddc07bd9bb9137c5e68d3dc2cc72e734aeb5e7f8c23e134b3",
+    "sha256": "74b4af04bd5d7139ebff07ccd1653d8efd5ccb99e32388eb03ab917b93366a80",
+    "distance": 73,
+    "source_row": 107
+  },
+  {
+    "index": 73,
+    "id": "WR-test-0248",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_79/7/3533.jpeg",
+    "condition": "public",
+    "label": "0.00",
+    "pixels": "14e78b94163652e6c541c7c4eddb964559580d445a9f4db57de01805ba0a5b10",
+    "sha256": "e52e781ebd8c399d7ed4ce548989d44ce0d9309c62cb4a145ca94a390681b982",
+    "distance": 70,
+    "source_row": 248
+  },
+  {
+    "index": 74,
+    "id": "WR-test-0342",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_37/16/1971.jpeg",
+    "condition": "public",
+    "label": "12312",
+    "pixels": "def7ad12a4f87b8adbfa374de5cd1ff3e4173b17e77f2fe9f4db6d991f5a333a",
+    "sha256": "7191ab4b8a5331cdcc3e51cb396ecff679a8c7a8e5d74d0b7d6bfa24d5871f42",
+    "distance": 91,
+    "source_row": 342
+  },
+  {
+    "index": 75,
+    "id": "WR-test-0122",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_32/15/0f5df5d296cb9c9a88486b513d2c4e66001faa6e.jpeg",
+    "condition": "public",
+    "label": "327.96",
+    "pixels": "931394a9bd7ca4246b28dc4c7e103f0ee45c3bf3042fcc12a53d082561b3d22f",
+    "sha256": "c65039196dd242278f91f52f0a7bad2abfcce7bc62ae4461e2b53a76b89649a1",
+    "distance": 76,
+    "source_row": 122
+  },
+  {
+    "index": 76,
+    "id": "WR-test-0253",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_72/5/b9000e4bbade47cfab4c23495bb404cb4d55aa07.jpeg",
+    "condition": "public",
+    "label": "245.00",
+    "pixels": "d8577bdd3eeebc504958f8a31f59223e6da0be09c4daa5e38fe3f0503e0c4940",
+    "sha256": "5942c4d67b97d25dbc2f84f53a91d6a37da3838cdcfa2cdc0cce22c22fa51a70",
+    "distance": 71,
+    "source_row": 253
+  },
+  {
+    "index": 77,
+    "id": "WR-test-0252",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_7/1/63ca7bb5d562b94021f5ee2bd40423508c2fb3cc.jpeg",
+    "condition": "public",
+    "label": "$19.77",
+    "pixels": "4bb6a469a17fc15eaab76f382cb70c42e964e2e48b542abe47d23e27b4dc2774",
+    "sha256": "4ebc055cc8b1efd55a9f78042afafe713d5de8785cfaf763e37b46730d41e0b5",
+    "distance": 91,
+    "source_row": 252
+  },
+  {
+    "index": 78,
+    "id": "WR-test-0172",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_13/10/ce16914d6f7a8c21a3d6a6b4c3075003eac7e86a.jpeg",
+    "condition": "public",
+    "label": "224,400",
+    "pixels": "3f52a3264970a9f828ae7724ea4161c27937892cafc908cb7e1a1a950d5b54c8",
+    "sha256": "d1d0f4af5735c9ccd722a443938dba953264957caaab6b7013efda996e1e21e2",
+    "distance": 75,
+    "source_row": 172
+  },
+  {
+    "index": 79,
+    "id": "WR-test-0442",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_44/17/c046099c78028056472cdcd0f221d2920c4a64c0.jpeg",
+    "condition": "public",
+    "label": "23.26",
+    "pixels": "d7829ffdf4dc0db5383aba01b84aac19dbd49685dc41be6d3bcb076716831e1b",
+    "sha256": "e879d40b9d49ab15e72eb2dba2bd03d8ce2dffe192530a4e189354a5ca12949d",
+    "distance": 77,
+    "source_row": 442
+  },
+  {
+    "index": 80,
+    "id": "WR-test-0156",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_1/0/40.jpeg",
+    "condition": "public",
+    "label": "19.20",
+    "pixels": "b106b7fc00d841761d54dcdeed90d92049986a56192c0ac1881f902618a38a33",
+    "sha256": "b90ad30fac4f2902e0fe9ce880f3dbbb344860dca476befeb7ed65b7f39a7114",
+    "distance": 62,
+    "source_row": 156
+  },
+  {
+    "index": 81,
+    "id": "WR-test-0242",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_58/20/375ac92e91a434a100134c84c897d80b61836d36.jpeg",
+    "condition": "public",
+    "label": "661.00",
+    "pixels": "189f9fefbf7bd95b2c320557188d651a4922da3cf1f0e6a98f7e09c799d783f0",
+    "sha256": "d1a2ec0ed7d1197715477b5904f6b8804f65d4f7c1ab891e5f0f88fad923c102",
+    "distance": 74,
+    "source_row": 242
+  },
+  {
+    "index": 82,
+    "id": "WR-test-0265",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_63/3/689682f492336bbab09e5b3382371d921b836411.jpeg",
+    "condition": "public",
+    "label": "$72.95",
+    "pixels": "54f4573b47fa00291ed67bf4a04b1029cd622f90aeacaeae2d51fac54059f69c",
+    "sha256": "0e7dbb2d6e97c4a4f78e4c2b1d05dcca6e5676c65a935b03608c7241fb9bb89f",
+    "distance": 85,
+    "source_row": 265
+  },
+  {
+    "index": 83,
+    "id": "WR-test-0014",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_7/1/4b017b140427879133ba70c627bcbb343b55f278.jpeg",
+    "condition": "public",
+    "label": "85.12",
+    "pixels": "5f791f5a3c4d66f14c278acd5d8e50932018c8bdb814c6a2fb1fe65453869279",
+    "sha256": "690aae3315af02564afccc7820f2a81d5dc68a0d5ddbda2dfbdda932a975e633",
+    "distance": 59,
+    "source_row": 14
+  },
+  {
+    "index": 84,
+    "id": "WR-test-0070",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_2/0/828ed85f4e772a9f1c7036c98cd21ab47e59ce56.jpeg",
+    "condition": "public",
+    "label": "12.97",
+    "pixels": "d3fa3ff1e9a4ec5aa630fa29d135b4edc6f50970d2b451a8d1c0ab30c8674de0",
+    "sha256": "d7c4bf6466dbb1f2548acd3cc37dd2e539868628f4796243cd6f4dda5c265c6c",
+    "distance": 87,
+    "source_row": 70
+  },
+  {
+    "index": 85,
+    "id": "WR-test-0464",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_89/9/567f2ef637c3cf189ce67e2094d5b02245baff86.jpeg",
+    "condition": "public",
+    "label": "9.29",
+    "pixels": "d11ead7d07f1ef387451eabe3accbd3f0d3ab6fb322365ca8917c4144e0a024d",
+    "sha256": "4ade4c70a78a960cb5951c0d415a1c95c853c137b5e9b0631c84afd3965035f6",
+    "distance": 88,
+    "source_row": 464
+  },
+  {
+    "index": 86,
+    "id": "WR-test-0434",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_67/4/7e4be25ee71a8d439fea9c000c1c2a2ea4440454.jpeg",
+    "condition": "public",
+    "label": "$34.13",
+    "pixels": "658e1fdbf1f1a44f98c05cfbaf64edd536fb9a7d208a499db37602917b341980",
+    "sha256": "d0978212653a1b3e6005c0169357146377992a04a10a1ae08ef705a9dc66fc97",
+    "distance": 93,
+    "source_row": 434
+  },
+  {
+    "index": 87,
+    "id": "WR-test-0220",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_64/3/cbf512cf7bde07e24c262b770d304143eac0bbaa.jpeg",
+    "condition": "public",
+    "label": "$5.64",
+    "pixels": "7ac495ff252806ed2f36c7fb69731fcf59f40fb5df54a32f2a4bfd63328114ae",
+    "sha256": "051c0845d8f9dde47b8568eacb0cb756a0b9e5babd8256105df138c7ae742da9",
+    "distance": 72,
+    "source_row": 220
+  },
+  {
+    "index": 88,
+    "id": "WR-test-0159",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_86/8/a528088663166437057ab31eb28532fcf93587e0.jpeg",
+    "condition": "public",
+    "label": "990.00",
+    "pixels": "b8eed70b128bf9ee0a2e024daf0e9a5ebbc82ed91f77153beb526b0788da2402",
+    "sha256": "eb1584192ab1950d28e172bd390941f75baf31c151baab592899074c87be2ef3",
+    "distance": 58,
+    "source_row": 159
+  },
+  {
+    "index": 89,
+    "id": "WR-test-0439",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_73/5/c4033e5ce372fedbef1d21603dd8736b5d465e24.jpeg",
+    "condition": "public",
+    "label": "$7.29",
+    "pixels": "434929d8834dabff980e44cdf311829c52c60f6b4f8e758e4635a8b07c2a6079",
+    "sha256": "5e5cf99a9dc2e642480e102afd7441ad31f6058dc1a786cfa20bfdb322508f0f",
+    "distance": 75,
+    "source_row": 439
+  },
+  {
+    "index": 90,
+    "id": "WR-test-0356",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_1/0/36bef8239a89c5ab98fb3b07656dcaf269c7fa1b.jpeg",
+    "condition": "public",
+    "label": "$13.03",
+    "pixels": "18da530db1e8d55f8a4bdabab4e9a888e76a22f3d14693591ce771236e935329",
+    "sha256": "3a294199fd3c194881bc78082385f9adb965b01e6e2a0eff3731555f1ba53adb",
+    "distance": 73,
+    "source_row": 356
+  },
+  {
+    "index": 91,
+    "id": "WR-test-0456",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_30/14/8cadfeaea2270b669b9b497e90d1bded5439e0de.jpeg",
+    "condition": "public",
+    "label": "$28.17",
+    "pixels": "642b7d894eac159d265d729f419a4110bc6939cc4b2ab75adcbe2c7cfd07ae3d",
+    "sha256": "965dc6d3ab69f1169d7341e24ba9f8970261cc242c1529c03b6a8170410666b0",
+    "distance": 78,
+    "source_row": 456
+  },
+  {
+    "index": 92,
+    "id": "WR-test-0348",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_10/10/2c6512feaa251a848ab63a10b19218af33de89e9.jpeg",
+    "condition": "public",
+    "label": "124.00",
+    "pixels": "b10f05a1ab411a8267601e5979deddb0c85dd5cb3bf5ab2215905937ba97a988",
+    "sha256": "07606ff97e2b094c68a4b85cf18d94eba690d78585ae79ebc4bdc57805987547",
+    "distance": 74,
+    "source_row": 348
+  },
+  {
+    "index": 93,
+    "id": "WR-test-0337",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_68/5/035328b05be076b4f7568a5f3efa10575e176ec0.jpeg",
+    "condition": "public",
+    "label": "248.60",
+    "pixels": "7e023c2883cab25a75acd315668549b705553a1fb0918fdeb69e565e9b9a7e37",
+    "sha256": "78e878c41d66af17469558accef179df4950305bdd04998434f1833b32fe329b",
+    "distance": 65,
+    "source_row": 337
+  },
+  {
+    "index": 94,
+    "id": "WR-test-0209",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_84/8/3834.jpeg",
+    "condition": "public",
+    "label": "65.66",
+    "pixels": "ddcc6783810776b1637d9004b249a9d2944c53b86b9ffb74e3cc8ec41f33e4ba",
+    "sha256": "b490eddfa50290913638d3a19e43a3baeab903725a3c29b50bf891094d11b3c0",
+    "distance": 83,
+    "source_row": 209
+  },
+  {
+    "index": 95,
+    "id": "WR-test-0467",
+    "dataset": "wildreceipt",
+    "source": "image_files/Image_32/15/2064.jpeg",
+    "condition": "public",
+    "label": "19.69",
+    "pixels": "fd29a929ea700cf338348183f065966982dc21a664db739a297797ef8961bc19",
+    "sha256": "a75cd84ee960c5c1e257f71e656a225d9e9f3a1b04c709a66a966f51c98d27c9",
+    "distance": 55,
+    "source_row": 467
+  },
+  {
+    "id": "INK-01-01",
+    "source": "River Bakery",
+    "dataset": "india",
+    "condition": "cash_round",
+    "label": "1,615.00",
+    "ledger": {
+      "items": [
+        98929,
+        24868,
+        11177
+      ],
+      "discount": 0,
+      "fee": 1900,
+      "tax": 24638,
+      "rounding": -12,
+      "sign": 1,
+      "printed": [
+        [
+          "Cash Paid",
+          161500
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 96,
+    "sha256": "025ff5090e87e0ef83cb3b9aa9eaec263a326c0c43481aba021c5a48ca92277f",
+    "pixels": "3cc3dcaaec67e4e299ef60ed8690ffefcbf8e3b947c982e0082e3edede883da3",
+    "distance": 68
+  },
+  {
+    "id": "INK-01-02",
+    "source": "River Bakery",
+    "dataset": "india",
+    "condition": "faded_round",
+    "label": "1,251.00",
+    "ledger": {
+      "items": [
+        81372,
+        19613,
+        5004
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 19078,
+      "rounding": 33,
+      "sign": 1,
+      "printed": [
+        [
+          "Cash Paid",
+          125100
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 97,
+    "sha256": "170b1c44e1dace89a4fff091c2fbf67fc170d1ff413fb36d5e4961d1b63b5473",
+    "pixels": "12c29f999b7882e7ea51adad6cc4d604412f192623335d40a5664dcb740e521a",
+    "distance": 40
+  },
+  {
+    "id": "INK-01-03",
+    "source": "River Bakery",
+    "dataset": "india",
+    "condition": "near_tender",
+    "label": "959.72",
+    "ledger": {
+      "items": [
+        60013,
+        8580,
+        12739
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 14640,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Grand Total",
+          95972
+        ],
+        [
+          "Cash tendered",
+          95980
+        ],
+        [
+          "Change due",
+          8
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 98,
+    "sha256": "3299485b831f1af4b518f6e2f3a71f0ce5492f50f99962504cf520c967defb56",
+    "pixels": "062780b7719a655a296ac9e4d1e24e373081742c4cbe2718ee9ab664fc5b510d",
+    "distance": 53
+  },
+  {
+    "id": "INK-01-04",
+    "source": "River Bakery",
+    "dataset": "india",
+    "condition": "dual_cash",
+    "label": "2,012.92",
+    "ledger": {
+      "items": [
+        137497,
+        21683,
+        9706
+      ],
+      "discount": 0,
+      "fee": 1700,
+      "tax": 30706,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Grand Total",
+          201292
+        ],
+        [
+          "Cash tendered",
+          110000
+        ],
+        [
+          "Cash tendered",
+          110000
+        ],
+        [
+          "Change due",
+          18708
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 99,
+    "sha256": "b5c2d992c3515ec22ba1a67ae5e0e2e1e428408ba0e9565ffdd420b9ac6518c2",
+    "pixels": "f8c4e3887363aaa979e85fa5036b9be2a871b1bf2f9922ef6dfa3f98b78c1c43",
+    "distance": 44
+  },
+  {
+    "id": "INK-01-05",
+    "source": "River Bakery",
+    "dataset": "india",
+    "condition": "duplicate_summary",
+    "label": "1,729.67",
+    "ledger": {
+      "items": [
+        129687,
+        13687,
+        3209
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 26384,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Grand Total",
+          172967
+        ],
+        [
+          "Cash tendered",
+          180000
+        ],
+        [
+          "Change due",
+          7033
+        ],
+        [
+          "Cash summary",
+          180000
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 100,
+    "sha256": "c55acb610e2d73d64747d37431d921c0ee9e30e31cc3fd01481f21270662e819",
+    "pixels": "472e58bd02e94e23772afc1b7d4b42835c101b5e7c14dc173a0cb04cd682bc8b",
+    "distance": 38
+  },
+  {
+    "id": "INK-01-06",
+    "source": "River Bakery",
+    "dataset": "india",
+    "condition": "balance",
+    "label": "1,524.52",
+    "ledger": {
+      "items": [
+        111475,
+        7525,
+        10196
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 23256,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Total",
+          152452
+        ],
+        [
+          "Settlement rounding",
+          48
+        ],
+        [
+          "Balance",
+          152500
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 101,
+    "sha256": "38190e8a343ba599072a1c25afcc7b2468a0f5cad955bf6f9335854b12b4f5ab",
+    "pixels": "82f3629de6955a67d15407c8b4ad3219c3104bfee38ff91eca1abb5f50cd9718",
+    "distance": 46
+  },
+  {
+    "id": "INK-01-07",
+    "source": "River Bakery",
+    "dataset": "india",
+    "condition": "card_settlement",
+    "label": "862.02",
+    "ledger": {
+      "items": [
+        41883,
+        17874,
+        11295
+      ],
+      "discount": 0,
+      "fee": 2000,
+      "tax": 13150,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Grand Total",
+          86202
+        ],
+        [
+          "Card payment",
+          -86202
+        ],
+        [
+          "Balance",
+          0
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 102,
+    "sha256": "c983591cc8bc29b19923868f4b670fd79c57c8102d85fe9f0a0e08c754c4ec3d",
+    "pixels": "2cd1455de7cf1475eff13ab57059cc479d2eec6d0b9e6640f30440bf5efeaa46",
+    "distance": 33
+  },
+  {
+    "id": "INK-01-08",
+    "source": "River Bakery",
+    "dataset": "india",
+    "condition": "gift_cash",
+    "label": "1,287.73",
+    "ledger": {
+      "items": [
+        97747,
+        20317,
+        6654
+      ],
+      "discount": 15589,
+      "fee": 0,
+      "tax": 19644,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Grand Total",
+          128773
+        ],
+        [
+          "Gift card",
+          32193
+        ],
+        [
+          "Cash paid",
+          96580
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 103,
+    "sha256": "d0fe1c62270b484e7c17f2d676046e836c1ef72cf99e9885b5a912eba708eaee",
+    "pixels": "95ebd2a330f965bd636ad8f2a5cc658bece2db5807651314440d2f47502a0dbd",
+    "distance": 28
+  },
+  {
+    "id": "INK-01-09",
+    "source": "River Bakery",
+    "dataset": "india",
+    "condition": "missing",
+    "label": null,
+    "ledger": {
+      "items": [
+        60231,
+        28090,
+        12356
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 18122,
+      "rounding": 0,
+      "sign": 1,
+      "printed": []
+    },
+    "render_seed": 91827643,
+    "index": 104,
+    "sha256": "702a47aa8198126d33004cd7492ccbc7057ae12c68f9d0d188aa908d00cf7c10",
+    "pixels": "979090077683c775e6f6349fda154e29ec9ba6228320efb993e5977347c64bea",
+    "distance": 65
+  },
+  {
+    "id": "INK-01-10",
+    "source": "River Bakery",
+    "dataset": "india",
+    "condition": "missing_tax",
+    "label": null,
+    "ledger": {
+      "items": [
+        34832,
+        27150,
+        8912
+      ],
+      "discount": 0,
+      "fee": 3200,
+      "tax": 13336,
+      "rounding": 0,
+      "sign": 1,
+      "printed": []
+    },
+    "render_seed": 91827643,
+    "index": 105,
+    "sha256": "04794098a2c419cfb3c1670a490f0ed70ab076521cb15e40719a294af07896aa",
+    "pixels": "1b6931d5be7a7dd96aafc212aa6bc92ca8cac52613882e6f96ba5b6fbd87056f",
+    "distance": 39
+  },
+  {
+    "id": "INK-01-11",
+    "source": "River Bakery",
+    "dataset": "india",
+    "condition": "zero",
+    "label": "0.00",
+    "ledger": {
+      "items": [
+        16022,
+        3056,
+        9968
+      ],
+      "discount": 29046,
+      "fee": 0,
+      "tax": 0,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Grand Total",
+          0
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 106,
+    "sha256": "87902547e5f5eba600a35dad943c122a540750c1ed0da4ce40372accbe769505",
+    "pixels": "5dd7353fbee1380b6bb0d0bc48f16fce4d85bcc3a2e116076991a5249f47294e",
+    "distance": 33
+  },
+  {
+    "id": "INK-01-12",
+    "source": "River Bakery",
+    "dataset": "india",
+    "condition": "refund",
+    "label": "-1,264.05",
+    "ledger": {
+      "items": [
+        69573,
+        28753,
+        8797
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 19282,
+      "rounding": 0,
+      "sign": -1,
+      "printed": [
+        [
+          "Credit total",
+          -126405
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 107,
+    "sha256": "5865f66a2d35299afe8ff32e4e78a7b51927616c906fe12677b1a5fbeb8ff4b9",
+    "pixels": "3aed56da4ce5c88a6fa51fe648b75242319256e35b409667363671fac858e9a6",
+    "distance": 44
+  },
+  {
+    "id": "INK-02-01",
+    "source": "Peak Outdoor",
+    "dataset": "india",
+    "condition": "cash_round",
+    "label": "253.00",
+    "ledger": {
+      "items": [
+        11945,
+        5521,
+        5105
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 2708,
+      "rounding": 21,
+      "sign": 1,
+      "printed": [
+        [
+          "Cash Applied",
+          25300
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 108,
+    "sha256": "3e300e7a702a259339b74bc57d5665f5b4dfbf8b3e98c1ed0735d530f4eb6849",
+    "pixels": "0cac8753b60545ae188b4c5210e6d24b4f8ca4dca6ea5ef5695a7045ee9e73d1",
+    "distance": 51
+  },
+  {
+    "id": "INK-02-02",
+    "source": "Peak Outdoor",
+    "dataset": "india",
+    "condition": "faded_round",
+    "label": "1,068.00",
+    "ledger": {
+      "items": [
+        76754,
+        17806,
+        800
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 11444,
+      "rounding": -4,
+      "sign": 1,
+      "printed": [
+        [
+          "Cash Applied",
+          106800
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 109,
+    "sha256": "ed8a38e9d94692b9235b8a9f4741b591c03c5a0e5c47a25870b0452dc2979b2a",
+    "pixels": "a35e066c44af95f40bf242c53b1cb6da5115bd6317d796a8a46a903049a0dccc",
+    "distance": 44
+  },
+  {
+    "id": "INK-02-03",
+    "source": "Peak Outdoor",
+    "dataset": "india",
+    "condition": "near_tender",
+    "label": "1,029.52",
+    "ledger": {
+      "items": [
+        75368,
+        26977,
+        2023
+      ],
+      "discount": 13046,
+      "fee": 600,
+      "tax": 11030,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Invoice amount",
+          102952
+        ],
+        [
+          "Cash tendered",
+          102965
+        ],
+        [
+          "Change due",
+          13
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 110,
+    "sha256": "57ffd4095f4176b4442be1e55c6a87306d562a7492be184040ff655a169dad31",
+    "pixels": "dc9e693197b4f70ca2ce598e69c1a36730fca96d67e5202d3a3eae34472c5d17",
+    "distance": 41
+  },
+  {
+    "id": "INK-02-04",
+    "source": "Peak Outdoor",
+    "dataset": "india",
+    "condition": "dual_cash",
+    "label": "742.72",
+    "ledger": {
+      "items": [
+        56546,
+        7703,
+        2065
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 7958,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Invoice amount",
+          74272
+        ],
+        [
+          "Cash tendered",
+          40000
+        ],
+        [
+          "Cash tendered",
+          40000
+        ],
+        [
+          "Change due",
+          5728
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 111,
+    "sha256": "9d33b8b38ec17996cf5d410b0236c796138d530ba024429224209ae96b3ae3ae",
+    "pixels": "8ee1aa8a6fb6c63f94d82b0f6fa5d4b201dc4569f5981c1ba51f531d11c5fc86",
+    "distance": 46
+  },
+  {
+    "id": "INK-02-05",
+    "source": "Peak Outdoor",
+    "dataset": "india",
+    "condition": "duplicate_summary",
+    "label": "867.77",
+    "ledger": {
+      "items": [
+        69787,
+        15624,
+        3136
+      ],
+      "discount": 11068,
+      "fee": 0,
+      "tax": 9298,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Invoice amount",
+          86777
+        ],
+        [
+          "Cash tendered",
+          90000
+        ],
+        [
+          "Change due",
+          3223
+        ],
+        [
+          "Cash summary",
+          90000
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 112,
+    "sha256": "def713b6a94bfa9da7d7d8633c297bf4740acf96f76345c6195b15ffd7abc86d",
+    "pixels": "9173e41d7a7a7cca589e535d3ca5190bceb55fae667567222d5a8a0bfcbd12a3",
+    "distance": 55
+  },
+  {
+    "id": "INK-02-06",
+    "source": "Peak Outdoor",
+    "dataset": "india",
+    "condition": "balance",
+    "label": "1,731.09",
+    "ledger": {
+      "items": [
+        142810,
+        5645,
+        5006
+      ],
+      "discount": 0,
+      "fee": 1100,
+      "tax": 18548,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Total",
+          173109
+        ],
+        [
+          "Settlement rounding",
+          -9
+        ],
+        [
+          "Balance",
+          173100
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 113,
+    "sha256": "37b5a2aa15c1d619d3e641afad100eb79580871cb3382aed2b0480c0f37b968f",
+    "pixels": "ab4df6df4870af5b29e25239c7158b7b7ad72159fcf7433ea15e36a8818b760d",
+    "distance": 44
+  },
+  {
+    "id": "INK-02-07",
+    "source": "Peak Outdoor",
+    "dataset": "india",
+    "condition": "card_settlement",
+    "label": "256.46",
+    "ledger": {
+      "items": [
+        9644,
+        7611,
+        8914
+      ],
+      "discount": 3271,
+      "fee": 0,
+      "tax": 2748,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Invoice amount",
+          25646
+        ],
+        [
+          "VISA (Completed)",
+          -25646
+        ],
+        [
+          "Balance",
+          0
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 114,
+    "sha256": "c3b7815c83c2a1aab57f2d0688fbbdc6b6624d2a5092999bf629c1183fb3e2ae",
+    "pixels": "1046e42f14849876fa73682b0ed46308350d80b8f0ff384a4cd5760eeb9fbf0d",
+    "distance": 37
+  },
+  {
+    "id": "INK-02-08",
+    "source": "Peak Outdoor",
+    "dataset": "india",
+    "condition": "gift_cash",
+    "label": "1,605.84",
+    "ledger": {
+      "items": [
+        145873,
+        11352,
+        6635
+      ],
+      "discount": 20482,
+      "fee": 0,
+      "tax": 17206,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Invoice amount",
+          160584
+        ],
+        [
+          "Cash paid",
+          107592
+        ],
+        [
+          "Gift card",
+          52992
+        ],
+        [
+          "Coupon savings",
+          20482
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 115,
+    "sha256": "d40ed207c7c5948f604365272ea4cef0080e574765554a79467b4eadfb7011c7",
+    "pixels": "9ac586ba7344c7180f9df0f985ea8db1628e6edf8af9f1fa47a6ed14072a672b",
+    "distance": 30
+  },
+  {
+    "id": "INK-02-09",
+    "source": "Peak Outdoor",
+    "dataset": "india",
+    "condition": "missing",
+    "label": null,
+    "ledger": {
+      "items": [
+        51438,
+        7449,
+        5554
+      ],
+      "discount": 0,
+      "fee": 1200,
+      "tax": 7876,
+      "rounding": 0,
+      "sign": 1,
+      "printed": []
+    },
+    "render_seed": 91827643,
+    "index": 116,
+    "sha256": "50e91ea241f0e8cb3c5e7e1432d499719ca3e0487f8dbce2b2a660228eb3d517",
+    "pixels": "7a35bbaadb5c1c3b34ba174fe35c3c96dab140059b7affa3ba69e25923fe4f83",
+    "distance": 47
+  },
+  {
+    "id": "INK-02-10",
+    "source": "Peak Outdoor",
+    "dataset": "india",
+    "condition": "missing_tax",
+    "label": null,
+    "ledger": {
+      "items": [
+        9363,
+        4140,
+        10520
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 2882,
+      "rounding": 0,
+      "sign": 1,
+      "printed": []
+    },
+    "render_seed": 91827643,
+    "index": 117,
+    "sha256": "b5d06b695bb32673e4acd82792c06b0a4a01b6f64ecb105e2a5bf1a89fc18b85",
+    "pixels": "aac650345a4d914065d8e8433b536a985f96d91790430569923b90977a07199b",
+    "distance": 40
+  },
+  {
+    "id": "INK-02-11",
+    "source": "Peak Outdoor",
+    "dataset": "india",
+    "condition": "zero",
+    "label": "0.00",
+    "ledger": {
+      "items": [
+        136063,
+        4645,
+        1520
+      ],
+      "discount": 142228,
+      "fee": 0,
+      "tax": 0,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Invoice amount",
+          0
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 118,
+    "sha256": "3da05ccacddc6cfb5ff202f50f3ce6b4a90cd2ca828b3219eb2e39fef066de29",
+    "pixels": "e5442b241deecdacff00a767646397661c2fd8f7b87ec1b2c185d416f3afad0b",
+    "distance": 32
+  },
+  {
+    "id": "INK-02-12",
+    "source": "Peak Outdoor",
+    "dataset": "india",
+    "condition": "refund",
+    "label": "-1,286.88",
+    "ledger": {
+      "items": [
+        98812,
+        3387,
+        10801
+      ],
+      "discount": 0,
+      "fee": 1900,
+      "tax": 13788,
+      "rounding": 0,
+      "sign": -1,
+      "printed": [
+        [
+          "Credit total",
+          -128688
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 119,
+    "sha256": "ce78aafcb15147b9fd5d55fb30f3bb174e831adb6e9dd219016afe8e0300d642",
+    "pixels": "ce3f8f5892edc833f496ea3c97e7c041b9dfbd1de1ca59b4bb0e7e28f4e20fdc",
+    "distance": 25
+  },
+  {
+    "id": "INK-03-01",
+    "source": "Park Paper",
+    "dataset": "india",
+    "condition": "cash_round",
+    "label": "722.00",
+    "ledger": {
+      "items": [
+        34101,
+        29242,
+        1145
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 7738,
+      "rounding": -26,
+      "sign": 1,
+      "printed": [
+        [
+          "Paid in cash",
+          72200
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 120,
+    "sha256": "c88a191b879ded695858783f6e54e1d99d2a71675e1f6888566b04d7dc9a39ba",
+    "pixels": "679f688f248cee856e22ae0ec032517d85e811084c49917e59b48a4f72b68d1e",
+    "distance": 59
+  },
+  {
+    "id": "INK-03-02",
+    "source": "Park Paper",
+    "dataset": "india",
+    "condition": "faded_round",
+    "label": "1,723.00",
+    "ledger": {
+      "items": [
+        128096,
+        16510,
+        7407
+      ],
+      "discount": 0,
+      "fee": 1800,
+      "tax": 18458,
+      "rounding": 29,
+      "sign": 1,
+      "printed": [
+        [
+          "Paid in cash",
+          172300
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 121,
+    "sha256": "1ca178339b2177dc5abe3f11c74db187e5b5a63be4babb63d541d09a50533dab",
+    "pixels": "8c839856256ef1e83c32223beae35b70b66dea65130b32c28b93f2e36bfdf1e2",
+    "distance": 51
+  },
+  {
+    "id": "INK-03-03",
+    "source": "Park Paper",
+    "dataset": "india",
+    "condition": "near_tender",
+    "label": "1,003.78",
+    "ledger": {
+      "items": [
+        72221,
+        12444,
+        4959
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 10754,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Total due",
+          100378
+        ],
+        [
+          "Cash tendered",
+          100397
+        ],
+        [
+          "Change due",
+          19
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 122,
+    "sha256": "b3d2267e359bb2d8dac535607ccc562d923f84218a53c995576f9c4808f7ea11",
+    "pixels": "fa50543f27300139919a8fb5924fa21ed651758e964a950b3bbadafdec006925",
+    "distance": 47
+  },
+  {
+    "id": "INK-03-04",
+    "source": "Park Paper",
+    "dataset": "india",
+    "condition": "dual_cash",
+    "label": "1,730.52",
+    "ledger": {
+      "items": [
+        143448,
+        7955,
+        3107
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 18542,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Total due",
+          173052
+        ],
+        [
+          "Cash tendered",
+          90000
+        ],
+        [
+          "Cash tendered",
+          90000
+        ],
+        [
+          "Change due",
+          6948
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 123,
+    "sha256": "e2418fd4b80aa45d6bf0fcae1d10f00eae44fa4066bdd62c990b37de7d5f670e",
+    "pixels": "a72fd436e31bac6c9b0a1ba6b5896e562ab054b08640edbbb24502674a6c288b",
+    "distance": 51
+  },
+  {
+    "id": "INK-03-05",
+    "source": "Park Paper",
+    "dataset": "india",
+    "condition": "duplicate_summary",
+    "label": "775.80",
+    "ledger": {
+      "items": [
+        32739,
+        24849,
+        8980
+      ],
+      "discount": 0,
+      "fee": 2700,
+      "tax": 8312,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Total due",
+          77580
+        ],
+        [
+          "Cash tendered",
+          80000
+        ],
+        [
+          "Change due",
+          2420
+        ],
+        [
+          "Cash summary",
+          80000
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 124,
+    "sha256": "ca6a4b8ebeac179fc7243ccf3f3c861f2a3145ce05303b9266b114217b2918e1",
+    "pixels": "3a0d1eb3bfeb62cefc9c6a4cf812fee82d837d1c5385228f1c98ae09429357dd",
+    "distance": 36
+  },
+  {
+    "id": "INK-03-06",
+    "source": "Park Paper",
+    "dataset": "india",
+    "condition": "balance",
+    "label": "642.70",
+    "ledger": {
+      "items": [
+        40776,
+        11039,
+        5569
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 6886,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Total",
+          64270
+        ],
+        [
+          "Settlement rounding",
+          30
+        ],
+        [
+          "Balance",
+          64300
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 125,
+    "sha256": "f47e28ed81e8fc195c05ba291661dca57439295a4d13502f57d0ab40c5812dbe",
+    "pixels": "6e8c60c183c309510a31528a24ae6a570d46c08e9cde60cc1a2341d7e7611980",
+    "distance": 53
+  },
+  {
+    "id": "INK-03-07",
+    "source": "Park Paper",
+    "dataset": "india",
+    "condition": "card_settlement",
+    "label": "1,390.65",
+    "ledger": {
+      "items": [
+        101100,
+        19024,
+        4041
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 14900,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Total due",
+          139065
+        ],
+        [
+          "Card payment",
+          -139065
+        ],
+        [
+          "Balance",
+          0
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 126,
+    "sha256": "85e9d888f61f05c9dbd67248d5d76615fbd6811e9361355828e5ac61c1fb65b6",
+    "pixels": "2b9a9f813fc0185636242e67419d33d71be5dd6650161085ade1860064350ce1",
+    "distance": 30
+  },
+  {
+    "id": "INK-03-08",
+    "source": "Park Paper",
+    "dataset": "india",
+    "condition": "gift_cash",
+    "label": "903.51",
+    "ledger": {
+      "items": [
+        76611,
+        6115,
+        7869
+      ],
+      "discount": 11324,
+      "fee": 1400,
+      "tax": 9680,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Total due",
+          90351
+        ],
+        [
+          "Gift card",
+          24394
+        ],
+        [
+          "Cash paid",
+          65957
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 127,
+    "sha256": "478834072e6171505e622226fd33cd6dd2f1e2d2404f25857b2c5b97be544a4f",
+    "pixels": "3f73eddd0a5093e8dd8e971c559b3fedc72d73e665ff9d414e96893be282f991",
+    "distance": 39
+  },
+  {
+    "id": "INK-03-09",
+    "source": "Park Paper",
+    "dataset": "india",
+    "condition": "missing",
+    "label": null,
+    "ledger": {
+      "items": [
+        22487,
+        28145,
+        1623
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 6270,
+      "rounding": 0,
+      "sign": 1,
+      "printed": []
+    },
+    "render_seed": 91827643,
+    "index": 128,
+    "sha256": "5599770a1d41bb721932eca47a345c4cce7e9d4c37189ee42c8c4d6b32b4faa2",
+    "pixels": "b1950b0ca6b16d5314519c9063983b7a36a86748d965e41a514c0df64de9b8ac",
+    "distance": 32
+  },
+  {
+    "id": "INK-03-10",
+    "source": "Park Paper",
+    "dataset": "india",
+    "condition": "missing_tax",
+    "label": null,
+    "ledger": {
+      "items": [
+        34734,
+        8130,
+        4425
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 5674,
+      "rounding": 0,
+      "sign": 1,
+      "printed": []
+    },
+    "render_seed": 91827643,
+    "index": 129,
+    "sha256": "8359c7a3634281a4b991c0510c79c1b6df66f0430dfee55f7a74a7797928560b",
+    "pixels": "26fd268aafbc47e6eef9ac6cd30fde860ac589a6e79f5d7a1542892496816f64",
+    "distance": 39
+  },
+  {
+    "id": "INK-03-11",
+    "source": "Park Paper",
+    "dataset": "india",
+    "condition": "zero",
+    "label": "0.00",
+    "ledger": {
+      "items": [
+        109594,
+        15098,
+        1271
+      ],
+      "discount": 125963,
+      "fee": 0,
+      "tax": 0,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Total due",
+          0
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 130,
+    "sha256": "1c9008a19dcacc2672ef528be2e85e1b821332b5fbb53a7f31f8212d795e3150",
+    "pixels": "e210fb4a75a86def936369caf08f73444c220632d28503e9a345c512f3a3f96e",
+    "distance": 38
+  },
+  {
+    "id": "INK-03-12",
+    "source": "Park Paper",
+    "dataset": "india",
+    "condition": "refund",
+    "label": "-1,118.44",
+    "ledger": {
+      "items": [
+        60591,
+        29143,
+        10126
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 11984,
+      "rounding": 0,
+      "sign": -1,
+      "printed": [
+        [
+          "Credit total",
+          -111844
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 131,
+    "sha256": "babb841b74aa1f8dac306c92b7c0fb20fa34c89becbad7bcf8dac1dd58d8b1e6",
+    "pixels": "0b96b6fad34dfcd5179e2143b0d2b414a389a92e19ad14e65e5d993bdd2e66c3",
+    "distance": 33
+  },
+  {
+    "id": "INK-04-01",
+    "source": "Indigo Tea",
+    "dataset": "india",
+    "condition": "cash_round",
+    "label": "1,227.00",
+    "ledger": {
+      "items": [
+        73050,
+        24418,
+        5885
+      ],
+      "discount": 0,
+      "fee": 600,
+      "tax": 18712,
+      "rounding": 35,
+      "sign": 1,
+      "printed": [
+        [
+          "CASH PAID",
+          122700
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 132,
+    "sha256": "5d7fcc900851697eb0223b3c754cd228a1d5eb8125b2f55f638a3e390b614292",
+    "pixels": "a224ddaeba037305afb97697cdd2a2f9c47a3e92df9f8a8e84bbd9ceb90ea566",
+    "distance": 45
+  },
+  {
+    "id": "INK-04-02",
+    "source": "Indigo Tea",
+    "dataset": "india",
+    "condition": "faded_round",
+    "label": "850.00",
+    "ledger": {
+      "items": [
+        53050,
+        16866,
+        2136
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 12970,
+      "rounding": -22,
+      "sign": 1,
+      "printed": [
+        [
+          "CASH PAID",
+          85000
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 133,
+    "sha256": "349ee44086a2b38d2f300758e467f31f08ed80b31d8193c16666c0f266aaccde",
+    "pixels": "defe2d818ca4cfaede145b4065cfd86ed577ae7ca6af9c3493ae4e14425518f6",
+    "distance": 48
+  },
+  {
+    "id": "INK-04-03",
+    "source": "Indigo Tea",
+    "dataset": "india",
+    "condition": "near_tender",
+    "label": "736.49",
+    "ledger": {
+      "items": [
+        56114,
+        8821,
+        6396
+      ],
+      "discount": 8916,
+      "fee": 0,
+      "tax": 11234,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Net payable",
+          73649
+        ],
+        [
+          "Cash tendered",
+          73671
+        ],
+        [
+          "Change due",
+          22
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 134,
+    "sha256": "fbe544d3cc2ad6f11fb3cafa689bd11403256d4456129fa7d38f3ce2423d7c0f",
+    "pixels": "2e5df7b6dfd167b967acd6183fd63a48f2c68272b5e1f8ff607542c97241e0f4",
+    "distance": 42
+  },
+  {
+    "id": "INK-04-04",
+    "source": "Indigo Tea",
+    "dataset": "india",
+    "condition": "dual_cash",
+    "label": "1,085.72",
+    "ledger": {
+      "items": [
+        63804,
+        15059,
+        10347
+      ],
+      "discount": 0,
+      "fee": 2800,
+      "tax": 16562,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Net payable",
+          108572
+        ],
+        [
+          "Cash tendered",
+          60000
+        ],
+        [
+          "Cash tendered",
+          65000
+        ],
+        [
+          "Change due",
+          16428
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 135,
+    "sha256": "369abcef5502c4ada07b7dbac4e1c95d222e871ecb25a11b5201924f2c5a45de",
+    "pixels": "e86bc0bab3365ea47ba6320f8160783cb4a1e3f21a5ef38f3942310531b3256b",
+    "distance": 28
+  },
+  {
+    "id": "INK-04-05",
+    "source": "Indigo Tea",
+    "dataset": "india",
+    "condition": "duplicate_summary",
+    "label": "632.79",
+    "ledger": {
+      "items": [
+        24902,
+        30480,
+        5906
+      ],
+      "discount": 7661,
+      "fee": 0,
+      "tax": 9652,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Net payable",
+          63279
+        ],
+        [
+          "Cash tendered",
+          70000
+        ],
+        [
+          "Change due",
+          6721
+        ],
+        [
+          "Cash summary",
+          70000
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 136,
+    "sha256": "706f29a4a1cc43d595ed39b5c15b57eaa0f11e2cd6b0ea32bb4cc66ae867b24d",
+    "pixels": "49d08272406c636ac0340b32bd6f51a57270be2ecb1ffbda7c0416e7abe44d25",
+    "distance": 18
+  },
+  {
+    "id": "INK-04-06",
+    "source": "Indigo Tea",
+    "dataset": "india",
+    "condition": "balance",
+    "label": "253.36",
+    "ledger": {
+      "items": [
+        12415,
+        2161,
+        6896
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 3864,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Total",
+          25336
+        ],
+        [
+          "Settlement rounding",
+          -36
+        ],
+        [
+          "Balance",
+          25300
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 137,
+    "sha256": "3d9ddaf89acb98b2e1dad4e8087457b6aac0d5e7bd6472c6a2a31f7ef489408a",
+    "pixels": "0708392b5a8a430c4d8dd776cd1e7d26c02bb70a7cafec7f2753226198bfad76",
+    "distance": 40
+  },
+  {
+    "id": "INK-04-07",
+    "source": "Indigo Tea",
+    "dataset": "india",
+    "condition": "card_settlement",
+    "label": "1,008.20",
+    "ledger": {
+      "items": [
+        82571,
+        8248,
+        5798
+      ],
+      "discount": 12077,
+      "fee": 900,
+      "tax": 15380,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Net payable",
+          100820
+        ],
+        [
+          "VISA (Completed)",
+          -100820
+        ],
+        [
+          "Balance",
+          0
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 138,
+    "sha256": "1b12aff43ac95edde7392fcb7d3075b66df0bafd0d61103fed1b74788ffe149c",
+    "pixels": "a6d92b723e3c37645d1b9a971f925abe8762cd4126a9828682f9b87a4d3b100b",
+    "distance": 35
+  },
+  {
+    "id": "INK-04-08",
+    "source": "Indigo Tea",
+    "dataset": "india",
+    "condition": "gift_cash",
+    "label": "1,856.15",
+    "ledger": {
+      "items": [
+        145630,
+        23900,
+        10242
+      ],
+      "discount": 22471,
+      "fee": 0,
+      "tax": 28314,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Net payable",
+          185615
+        ],
+        [
+          "Gift card",
+          109512
+        ],
+        [
+          "Cash paid",
+          76103
+        ],
+        [
+          "Coupon savings",
+          22471
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 139,
+    "sha256": "6f963fbce507a5a137f5aa455f8e793373cbc07b2ede5cddc3e2241d44bfe470",
+    "pixels": "e003fa4c0988e3dc51e012cdf2cf011c81f97c71caea771e637c7ec00238ad35",
+    "distance": 18
+  },
+  {
+    "id": "INK-04-09",
+    "source": "Indigo Tea",
+    "dataset": "india",
+    "condition": "missing",
+    "label": null,
+    "ledger": {
+      "items": [
+        77355,
+        13836,
+        8163
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 17884,
+      "rounding": 0,
+      "sign": 1,
+      "printed": []
+    },
+    "render_seed": 91827643,
+    "index": 140,
+    "sha256": "fddbd8d356ac819b26b614f8924cd901c5ae032d69f021b64c138e6b1602f33b",
+    "pixels": "ba57b28bf3917e7b7963a078e5746bc8ab755f778021ab82f91d610e0c3e94a1",
+    "distance": 48
+  },
+  {
+    "id": "INK-04-10",
+    "source": "Indigo Tea",
+    "dataset": "india",
+    "condition": "missing_tax",
+    "label": null,
+    "ledger": {
+      "items": [
+        7643,
+        12026,
+        6644
+      ],
+      "discount": 0,
+      "fee": 3200,
+      "tax": 5312,
+      "rounding": 0,
+      "sign": 1,
+      "printed": []
+    },
+    "render_seed": 91827643,
+    "index": 141,
+    "sha256": "638444a728da12751d50d248cb45d3ffe1d0d757dd4a50435c7d009fad131af6",
+    "pixels": "5052dedc57a49796c28dc9f8bc92a4f8059252314ad462d2fdd774f2adf8b9a3",
+    "distance": 36
+  },
+  {
+    "id": "INK-04-11",
+    "source": "Indigo Tea",
+    "dataset": "india",
+    "condition": "zero",
+    "label": "0.00",
+    "ledger": {
+      "items": [
+        133487,
+        32535,
+        12602
+      ],
+      "discount": 178624,
+      "fee": 0,
+      "tax": 0,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Net payable",
+          0
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 142,
+    "sha256": "1c0b97a177679fdbedd4598db67807156e8dbe297a93cd6a76a387a3eaf391d0",
+    "pixels": "ed2af2432214de3f738a52d624065617e6424746a76e858aa8acf954b62a3b19",
+    "distance": 35
+  },
+  {
+    "id": "INK-04-12",
+    "source": "Indigo Tea",
+    "dataset": "india",
+    "condition": "refund",
+    "label": "-580.74",
+    "ledger": {
+      "items": [
+        20831,
+        26649,
+        1736
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 8858,
+      "rounding": 0,
+      "sign": -1,
+      "printed": [
+        [
+          "Credit total",
+          -58074
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 143,
+    "sha256": "6eaf604611b0a71529e6d85be3381b62bdaa568d4403abbfd067c20d4ad95496",
+    "pixels": "3b34783452057530fdacd7ae085dd41432e8669fe82a94f991acd2ca4c3d7ffd",
+    "distance": 40
+  },
+  {
+    "id": "INK-05-01",
+    "source": "Hill Optics",
+    "dataset": "india",
+    "condition": "cash_round",
+    "label": "679.00",
+    "ledger": {
+      "items": [
+        36709,
+        13174,
+        10770
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 7278,
+      "rounding": -31,
+      "sign": 1,
+      "printed": [
+        [
+          "Cash Paid",
+          67900
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 144,
+    "sha256": "da2389eb8c684f8dcc563ea333ce652911010459554bd71d9c600a98569f3de6",
+    "pixels": "30aac3ad78d620c2d070f40bffcd68b1712013c9a76a9c0fbf239e36e8e165fa",
+    "distance": 55
+  },
+  {
+    "id": "INK-05-02",
+    "source": "Hill Optics",
+    "dataset": "india",
+    "condition": "faded_round",
+    "label": "852.00",
+    "ledger": {
+      "items": [
+        49237,
+        19536,
+        7294
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 9128,
+      "rounding": 5,
+      "sign": 1,
+      "printed": [
+        [
+          "Cash Paid",
+          85200
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 145,
+    "sha256": "26e4d9a14651d14cf48d1ecf4f8b463de8c8dc575056ddb855f1fd7a032a573a",
+    "pixels": "d54ad9202bea4f2ac17a1324e42cd6c7dd37e55939ef45d1b8dca95108740ebf",
+    "distance": 45
+  },
+  {
+    "id": "INK-05-03",
+    "source": "Hill Optics",
+    "dataset": "india",
+    "condition": "near_tender",
+    "label": "755.85",
+    "ledger": {
+      "items": [
+        47188,
+        11058,
+        6441
+      ],
+      "discount": 0,
+      "fee": 2800,
+      "tax": 8098,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Amount due",
+          75585
+        ],
+        [
+          "Cash tendered",
+          75612
+        ],
+        [
+          "Change due",
+          27
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 146,
+    "sha256": "08493b33cbcaab08655c4cb07db37f8cbebe7bd122c87b6529802314a0191f7f",
+    "pixels": "d24420fcb3d8a85081e263cca5b22da080fc4ce7d10819aaafcfbb54649d86ba",
+    "distance": 39
+  },
+  {
+    "id": "INK-05-04",
+    "source": "Hill Optics",
+    "dataset": "india",
+    "condition": "dual_cash",
+    "label": "1,083.27",
+    "ledger": {
+      "items": [
+        85111,
+        1962,
+        9648
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 11606,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Amount due",
+          108327
+        ],
+        [
+          "Cash tendered",
+          60000
+        ],
+        [
+          "Cash tendered",
+          60000
+        ],
+        [
+          "Change due",
+          11673
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 147,
+    "sha256": "2a24ab87e9afab770316f99936759bd437207ddd04c90d9cba657341e204496f",
+    "pixels": "14fef218ac73b8aea8d5e0b578e72319c2331a25457229f377952e380569fbda",
+    "distance": 42
+  },
+  {
+    "id": "INK-05-05",
+    "source": "Hill Optics",
+    "dataset": "india",
+    "condition": "duplicate_summary",
+    "label": "1,928.79",
+    "ledger": {
+      "items": [
+        144747,
+        21947,
+        5519
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 20666,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Amount due",
+          192879
+        ],
+        [
+          "Cash tendered",
+          200000
+        ],
+        [
+          "Change due",
+          7121
+        ],
+        [
+          "Cash summary",
+          200000
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 148,
+    "sha256": "5131ae0db06d5a47769bbfeb860d5de63d361433d96d8f26f677e4061a96fe0b",
+    "pixels": "cf7adcddc66105a80c63c5f7e4c2989c8eccf3ae2b184ca0816e1a08d23ad14e",
+    "distance": 28
+  },
+  {
+    "id": "INK-05-06",
+    "source": "Hill Optics",
+    "dataset": "india",
+    "condition": "balance",
+    "label": "1,396.69",
+    "ledger": {
+      "items": [
+        95976,
+        23155,
+        4574
+      ],
+      "discount": 0,
+      "fee": 1000,
+      "tax": 14964,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Total",
+          139669
+        ],
+        [
+          "Settlement rounding",
+          31
+        ],
+        [
+          "Balance",
+          139700
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 149,
+    "sha256": "cf21fcc1b014dc79baa26b185db6c9ac2efc02de2e91250dcf78402dfb840ec7",
+    "pixels": "d552b4839ee89a528ddd7e2e89db4f89758f6b0515b9425d66401d0e1adfe5f2",
+    "distance": 46
+  },
+  {
+    "id": "INK-05-07",
+    "source": "Hill Optics",
+    "dataset": "india",
+    "condition": "card_settlement",
+    "label": "1,796.23",
+    "ledger": {
+      "items": [
+        127056,
+        21604,
+        11717
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 19246,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Amount due",
+          179623
+        ],
+        [
+          "Card payment",
+          -179623
+        ],
+        [
+          "Balance",
+          0
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 150,
+    "sha256": "a49057d362055dd2bb557a2524cbd1f497e522e121d9c6dc57f081b5677ef58c",
+    "pixels": "2ef483f37e6c4ff977afcaa87d061de518524ea519f3648ed44d26877f621cc5",
+    "distance": 50
+  },
+  {
+    "id": "INK-05-08",
+    "source": "Hill Optics",
+    "dataset": "india",
+    "condition": "gift_cash",
+    "label": "672.17",
+    "ledger": {
+      "items": [
+        55642,
+        11011,
+        1935
+      ],
+      "discount": 8573,
+      "fee": 0,
+      "tax": 7202,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Amount due",
+          67217
+        ],
+        [
+          "Cash paid",
+          32937
+        ],
+        [
+          "Gift card",
+          34280
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 151,
+    "sha256": "3ae8678bb7f7d9c789c74bec4e72e64cfd44e5f7417b8e4d3679775b3be03066",
+    "pixels": "5ab911c40add03ba5dd97348119f4b1f88bc6960ccb805956f8c367c57ef5b9f",
+    "distance": 35
+  },
+  {
+    "id": "INK-05-09",
+    "source": "Hill Optics",
+    "dataset": "india",
+    "condition": "missing",
+    "label": null,
+    "ledger": {
+      "items": [
+        137873,
+        14806,
+        10209
+      ],
+      "discount": 0,
+      "fee": 3200,
+      "tax": 19930,
+      "rounding": 0,
+      "sign": 1,
+      "printed": []
+    },
+    "render_seed": 91827643,
+    "index": 152,
+    "sha256": "2f8fc195932b477ccfb8d75f74eba0888f701d2ee2312b09777685e9643686ce",
+    "pixels": "72cb2faa73d0a7e90af9a2f747fb89915b6bdc4dbf6362068a15fc4715fe0dbb",
+    "distance": 46
+  },
+  {
+    "id": "INK-05-10",
+    "source": "Hill Optics",
+    "dataset": "india",
+    "condition": "missing_tax",
+    "label": null,
+    "ledger": {
+      "items": [
+        129520,
+        15390,
+        7340
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 18270,
+      "rounding": 0,
+      "sign": 1,
+      "printed": []
+    },
+    "render_seed": 91827643,
+    "index": 153,
+    "sha256": "0a64fe3e73ba196f3802ec87314eadf67897a33693a2b4102ecdc907e6b27d73",
+    "pixels": "f0abfb157b47464dd092585c7d84baa5abb10b3a0b9dd76e13ec7d315800f3c5",
+    "distance": 24
+  },
+  {
+    "id": "INK-05-11",
+    "source": "Hill Optics",
+    "dataset": "india",
+    "condition": "zero",
+    "label": "0.00",
+    "ledger": {
+      "items": [
+        14242,
+        3489,
+        8806
+      ],
+      "discount": 26537,
+      "fee": 0,
+      "tax": 0,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Amount due",
+          0
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 154,
+    "sha256": "1151aba3b0820fdda5e72ca8a92f93fd95a40c87bc5ab3dcf4662e4c8bffb0da",
+    "pixels": "1f6943238fdcd8b3ade628846183bf3627a40b6ca88ffadf0a1a6a0426e93b7b",
+    "distance": 28
+  },
+  {
+    "id": "INK-05-12",
+    "source": "Hill Optics",
+    "dataset": "india",
+    "condition": "refund",
+    "label": "-646.28",
+    "ledger": {
+      "items": [
+        25251,
+        27226,
+        2527
+      ],
+      "discount": 0,
+      "fee": 2700,
+      "tax": 6924,
+      "rounding": 0,
+      "sign": -1,
+      "printed": [
+        [
+          "Credit total",
+          -64628
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 155,
+    "sha256": "9e4206434cf4fff53d13a9f6b447f3f20755c7aa904708d84810effeb95ac158",
+    "pixels": "77579471ee7b8ecb32a0d24eca6adf9b8209b41335abca8e07312465b23725e3",
+    "distance": 13
+  },
+  {
+    "id": "INK-06-01",
+    "source": "Lotus Decor",
+    "dataset": "india",
+    "condition": "cash_round",
+    "label": "980.00",
+    "ledger": {
+      "items": [
+        63049,
+        18629,
+        1351
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 14946,
+      "rounding": 25,
+      "sign": 1,
+      "printed": [
+        [
+          "Cash Applied",
+          98000
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 156,
+    "sha256": "824547f15d8695190449b7485b3f3b1990dd797b114f7fbaa76e69871dba210e",
+    "pixels": "d4202a4b7937f1b2f5c316f7300502541f452e813cbe25490556fa134a951748",
+    "distance": 62
+  },
+  {
+    "id": "INK-06-02",
+    "source": "Lotus Decor",
+    "dataset": "india",
+    "condition": "faded_round",
+    "label": "2,176.00",
+    "ledger": {
+      "items": [
+        144935,
+        29690,
+        8513
+      ],
+      "discount": 0,
+      "fee": 1300,
+      "tax": 33198,
+      "rounding": -36,
+      "sign": 1,
+      "printed": [
+        [
+          "Cash Applied",
+          217600
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 157,
+    "sha256": "a41f36ff585e4538b0b8ce617b23f828d614b1e6676a4c3004a07ffd95af8df1",
+    "pixels": "8f919ae0fe7c6ac45c5d1d46605f7bcceddda2e04f63dec4ea00e2cdec0fdec7",
+    "distance": 50
+  },
+  {
+    "id": "INK-06-03",
+    "source": "Lotus Decor",
+    "dataset": "india",
+    "condition": "near_tender",
+    "label": "1,347.04",
+    "ledger": {
+      "items": [
+        101658,
+        27440,
+        1366
+      ],
+      "discount": 16308,
+      "fee": 0,
+      "tax": 20548,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Amount payable",
+          134704
+        ],
+        [
+          "Cash tendered",
+          134738
+        ],
+        [
+          "Change due",
+          34
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 158,
+    "sha256": "07a1e40f61c71509843f4a42a170a36893ad2a73bcb31a493d5e2186aa3c340f",
+    "pixels": "02bc52c8bec79a5900009931f9583b4ae96a5ce63ceeee407bea4d1fe5ba844c",
+    "distance": 42
+  },
+  {
+    "id": "INK-06-04",
+    "source": "Lotus Decor",
+    "dataset": "india",
+    "condition": "dual_cash",
+    "label": "424.96",
+    "ledger": {
+      "items": [
+        7307,
+        22274,
+        6433
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 6482,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Amount payable",
+          42496
+        ],
+        [
+          "Cash tendered",
+          30000
+        ],
+        [
+          "Cash tendered",
+          30000
+        ],
+        [
+          "Change due",
+          17504
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 159,
+    "sha256": "3202329e1665c811128bc513eeff36e74af867c8499b79b2c42bba1930630f79",
+    "pixels": "18e4ca15f04342b42e5d96016a1c0d9060b3845b4b0c9b4d0339522914d00f48",
+    "distance": 36
+  },
+  {
+    "id": "INK-06-05",
+    "source": "Lotus Decor",
+    "dataset": "india",
+    "condition": "duplicate_summary",
+    "label": "1,615.00",
+    "ledger": {
+      "items": [
+        121576,
+        19739,
+        12701
+      ],
+      "discount": 19252,
+      "fee": 2100,
+      "tax": 24636,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Amount payable",
+          161500
+        ],
+        [
+          "Cash tendered",
+          170000
+        ],
+        [
+          "Change due",
+          8500
+        ],
+        [
+          "Cash summary",
+          170000
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 160,
+    "sha256": "ed824907f491e4a4ff8b3435a51496a8422148754ffb96f627ade9847bdd9a7d",
+    "pixels": "e9bfd2cae237c85a4b87edc8977b7d1cd8daa5d1240cfff2ecb6519fe072b9e8",
+    "distance": 41
+  },
+  {
+    "id": "INK-06-06",
+    "source": "Lotus Decor",
+    "dataset": "india",
+    "condition": "balance",
+    "label": "631.20",
+    "ledger": {
+      "items": [
+        33037,
+        16501,
+        3954
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 9628,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Total",
+          63120
+        ],
+        [
+          "Settlement rounding",
+          -20
+        ],
+        [
+          "Balance",
+          63100
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 161,
+    "sha256": "02d422691366297b4b560170bd0b717862f6ffa3156ce622d219a76142b8a145",
+    "pixels": "bba790df2ab56e719689353cb0792a59d412dfc2e8325d62000d8df6d5e407b1",
+    "distance": 44
+  },
+  {
+    "id": "INK-06-07",
+    "source": "Lotus Decor",
+    "dataset": "india",
+    "condition": "card_settlement",
+    "label": "1,753.30",
+    "ledger": {
+      "items": [
+        140197,
+        17905,
+        11708
+      ],
+      "discount": 21226,
+      "fee": 0,
+      "tax": 26746,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Amount payable",
+          175330
+        ],
+        [
+          "VISA (Completed)",
+          -175330
+        ],
+        [
+          "Balance",
+          0
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 162,
+    "sha256": "e7e7e03a37dbfcb7428d46bfc92cd6b3ec6f293e83ac80c6467f3d9c516af33a",
+    "pixels": "daa1504f92e83aa6049ab3da99f53cf37d7b790d7165c5819265abf9b84b1277",
+    "distance": 27
+  },
+  {
+    "id": "INK-06-08",
+    "source": "Lotus Decor",
+    "dataset": "india",
+    "condition": "gift_cash",
+    "label": "572.99",
+    "ledger": {
+      "items": [
+        44801,
+        1919,
+        5347
+      ],
+      "discount": 6508,
+      "fee": 3000,
+      "tax": 8740,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Amount payable",
+          57299
+        ],
+        [
+          "Gift card",
+          14324
+        ],
+        [
+          "Cash paid",
+          42975
+        ],
+        [
+          "Coupon savings",
+          6508
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 163,
+    "sha256": "753423166b8d2f74f4d08d8d4874b6d6413c1b3f6555d784f63c34bcc2d4c7b7",
+    "pixels": "782fce9af92c9910871760d57a31a83151f266e52b853ed30f686faae1a27ce6",
+    "distance": 37
+  },
+  {
+    "id": "INK-06-09",
+    "source": "Lotus Decor",
+    "dataset": "india",
+    "condition": "missing",
+    "label": null,
+    "ledger": {
+      "items": [
+        32959,
+        8225,
+        9810
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 9178,
+      "rounding": 0,
+      "sign": 1,
+      "printed": []
+    },
+    "render_seed": 91827643,
+    "index": 164,
+    "sha256": "b20d5cab50d82a29104ffc43caba61ee18e80a8bbe45a0e2a0d8b83b4446a859",
+    "pixels": "7a7714a7f045f2a082299925a78aaae68032222ba1c892afe041f0bd43edb83e",
+    "distance": 39
+  },
+  {
+    "id": "INK-06-10",
+    "source": "Lotus Decor",
+    "dataset": "india",
+    "condition": "missing_tax",
+    "label": null,
+    "ledger": {
+      "items": [
+        48513,
+        14539,
+        7350
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 12672,
+      "rounding": 0,
+      "sign": 1,
+      "printed": []
+    },
+    "render_seed": 91827643,
+    "index": 165,
+    "sha256": "a234361579bcd6dbc53c0609a36fd10490db08cab50bff758aebf8a6acc05049",
+    "pixels": "eea7ea8cd8bd0c623b0612664677fd9a85ebe01b4064d9a22c2849500b44dbb0",
+    "distance": 27
+  },
+  {
+    "id": "INK-06-11",
+    "source": "Lotus Decor",
+    "dataset": "india",
+    "condition": "zero",
+    "label": "0.00",
+    "ledger": {
+      "items": [
+        102622,
+        12787,
+        969
+      ],
+      "discount": 116378,
+      "fee": 0,
+      "tax": 0,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Amount payable",
+          0
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 166,
+    "sha256": "f90503b8e9fbcd5522eb9770cd0ed22c2b50ec8d8817e0817817c76be0716a5d",
+    "pixels": "3ae60bba9642cf91715a3626ca02b0c283e513b5be59854d5a0f04b1be1b9809",
+    "distance": 34
+  },
+  {
+    "id": "INK-06-12",
+    "source": "Lotus Decor",
+    "dataset": "india",
+    "condition": "refund",
+    "label": "-752.71",
+    "ledger": {
+      "items": [
+        40780,
+        16752,
+        6257
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 11482,
+      "rounding": 0,
+      "sign": -1,
+      "printed": [
+        [
+          "Credit total",
+          -75271
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 167,
+    "sha256": "4965c8b2e5564bbc4ba9d01a45ab5de857aa131f83d1181bc8382fe7c4590ca8",
+    "pixels": "9f3a3591e352f905857862d79e13e7f62d6f8b1a4161f54c4252d6a60ac3aa2a",
+    "distance": 31
+  },
+  {
+    "id": "INK-07-01",
+    "source": "City Sports",
+    "dataset": "india",
+    "condition": "cash_round",
+    "label": "658.00",
+    "ledger": {
+      "items": [
+        48433,
+        2423,
+        1714
+      ],
+      "discount": 0,
+      "fee": 3200,
+      "tax": 10038,
+      "rounding": -8,
+      "sign": 1,
+      "printed": [
+        [
+          "Paid in cash",
+          65800
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 168,
+    "sha256": "0b421299244d262bd3087ea211ef2083a5b5d6ab51116a98afff99e6d3d90625",
+    "pixels": "35c2790b0ee481cc8776c541beaf45e3b51f7a7c9c86a1c6f94cd0eb7c1f0961",
+    "distance": 54
+  },
+  {
+    "id": "INK-07-02",
+    "source": "City Sports",
+    "dataset": "india",
+    "condition": "faded_round",
+    "label": "620.00",
+    "ledger": {
+      "items": [
+        45650,
+        1942,
+        4926
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 9454,
+      "rounding": 28,
+      "sign": 1,
+      "printed": [
+        [
+          "Paid in cash",
+          62000
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 169,
+    "sha256": "1ba0152273991467145ec4f0366061978c1a06c5f680b2ba507faa2750bdaa93",
+    "pixels": "86d05591ea18f4f3742860889cb4f4f07f46da81d603ca0a0ec14a6e175cd26e",
+    "distance": 22
+  },
+  {
+    "id": "INK-07-03",
+    "source": "City Sports",
+    "dataset": "india",
+    "condition": "near_tender",
+    "label": "1,862.27",
+    "ledger": {
+      "items": [
+        125600,
+        20343,
+        11876
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 28408,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Bill total",
+          186227
+        ],
+        [
+          "Cash tendered",
+          186268
+        ],
+        [
+          "Change due",
+          41
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 170,
+    "sha256": "2a0fe812c1b58b4d64f82c642b8f25d1e0ad909b3404c7ae8e190576d8bb7063",
+    "pixels": "fc602b61b645867db5d4ea7968e155641065c2d5400dd69800efa23c33d838d6",
+    "distance": 52
+  },
+  {
+    "id": "INK-07-04",
+    "source": "City Sports",
+    "dataset": "india",
+    "condition": "dual_cash",
+    "label": "2,044.96",
+    "ledger": {
+      "items": [
+        137304,
+        25720,
+        7278
+      ],
+      "discount": 0,
+      "fee": 3000,
+      "tax": 31194,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Bill total",
+          204496
+        ],
+        [
+          "Cash tendered",
+          110000
+        ],
+        [
+          "Cash tendered",
+          110000
+        ],
+        [
+          "Change due",
+          15504
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 171,
+    "sha256": "e1fa944a3d1c0213f634e7874bac780eece2c48cbf794a9c47f42e6268e26c86",
+    "pixels": "44cf2cd582d4a84b0b52cdc139eb6caadfae2069362686a56010938a9f0797eb",
+    "distance": 43
+  },
+  {
+    "id": "INK-07-05",
+    "source": "City Sports",
+    "dataset": "india",
+    "condition": "duplicate_summary",
+    "label": "712.46",
+    "ledger": {
+      "items": [
+        26704,
+        26011,
+        7663
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 10868,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Bill total",
+          71246
+        ],
+        [
+          "Cash tendered",
+          80000
+        ],
+        [
+          "Change due",
+          8754
+        ],
+        [
+          "Cash summary",
+          80000
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 172,
+    "sha256": "e0b5d2674807abc0ecd11df8b857969bd8ea889b750af324b5626d59a4718952",
+    "pixels": "c47c30e3e482b6c42846a880ce07d7f8700ca102d316c4ca018008018ba21e36",
+    "distance": 39
+  },
+  {
+    "id": "INK-07-06",
+    "source": "City Sports",
+    "dataset": "india",
+    "condition": "balance",
+    "label": "928.78",
+    "ledger": {
+      "items": [
+        52093,
+        24209,
+        2408
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 14168,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Total",
+          92878
+        ],
+        [
+          "Settlement rounding",
+          22
+        ],
+        [
+          "Balance",
+          92900
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 173,
+    "sha256": "52352689aba93b236d42dc173f9848c3bfef39be475b3d0686d3f237f2be7f40",
+    "pixels": "4df28bad1b5308f56ec9db55424feac67936c13b2c5c560cb2b187c58c11199d",
+    "distance": 21
+  },
+  {
+    "id": "INK-07-07",
+    "source": "City Sports",
+    "dataset": "india",
+    "condition": "card_settlement",
+    "label": "1,949.73",
+    "ledger": {
+      "items": [
+        143368,
+        11522,
+        8841
+      ],
+      "discount": 0,
+      "fee": 1500,
+      "tax": 29742,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Bill total",
+          194973
+        ],
+        [
+          "Card payment",
+          -194973
+        ],
+        [
+          "Balance",
+          0
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 174,
+    "sha256": "c0dc1502f3eb299307364077a9670f057ae63e1cf09c923ab39a5f0503b69fa1",
+    "pixels": "8681a48792e6407419495cf6e8364b96e943c9b894cb0e68fd3fc7bc0958ad3e",
+    "distance": 31
+  },
+  {
+    "id": "INK-07-08",
+    "source": "City Sports",
+    "dataset": "india",
+    "condition": "gift_cash",
+    "label": "1,255.99",
+    "ledger": {
+      "items": [
+        105600,
+        10487,
+        5557
+      ],
+      "discount": 15205,
+      "fee": 0,
+      "tax": 19160,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Bill total",
+          125599
+        ],
+        [
+          "Gift card",
+          40191
+        ],
+        [
+          "Cash paid",
+          85408
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 175,
+    "sha256": "f46d5aaa7804fb05d10c7cc4a7720b8078513b53d3f093e768f41c8bab1b1c5d",
+    "pixels": "d9c9274df403365bedefacda667377390e76d16cef82307e34c61d44aff47aae",
+    "distance": 29
+  },
+  {
+    "id": "INK-07-09",
+    "source": "City Sports",
+    "dataset": "india",
+    "condition": "missing",
+    "label": null,
+    "ledger": {
+      "items": [
+        4741,
+        9917,
+        4165
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 3388,
+      "rounding": 0,
+      "sign": 1,
+      "printed": []
+    },
+    "render_seed": 91827643,
+    "index": 176,
+    "sha256": "74035855dea86833bb4289fbf3fa568c04181113d7de638eec2ee571b1ae93a4",
+    "pixels": "80e6983e7b3c9adf639c5009418e62cc99665b6d88abe6f6c1510496d0d2e90c",
+    "distance": 53
+  },
+  {
+    "id": "INK-07-10",
+    "source": "City Sports",
+    "dataset": "india",
+    "condition": "missing_tax",
+    "label": null,
+    "ledger": {
+      "items": [
+        71965,
+        30661,
+        5682
+      ],
+      "discount": 0,
+      "fee": 1400,
+      "tax": 19748,
+      "rounding": 0,
+      "sign": 1,
+      "printed": []
+    },
+    "render_seed": 91827643,
+    "index": 177,
+    "sha256": "667f834d73a9c24ddbcc2b3cbf7a5225e30b2b4034521b042d63f711c463233e",
+    "pixels": "1b58d5cebdd64fe75bcc92624481221f3602562cce2610b39e78cfa794a664d2",
+    "distance": 46
+  },
+  {
+    "id": "INK-07-11",
+    "source": "City Sports",
+    "dataset": "india",
+    "condition": "zero",
+    "label": "0.00",
+    "ledger": {
+      "items": [
+        31356,
+        5324,
+        11492
+      ],
+      "discount": 48172,
+      "fee": 0,
+      "tax": 0,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Bill total",
+          0
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 178,
+    "sha256": "5949964a5ff08d296621058118cc81cebd5db9f59c7f071ff5fa8d762e032273",
+    "pixels": "108d042a39a6525adbb94825f51d8bb298a15ce87f9d9e9e3811253631e85432",
+    "distance": 32
+  },
+  {
+    "id": "INK-07-12",
+    "source": "City Sports",
+    "dataset": "india",
+    "condition": "refund",
+    "label": "-1,104.35",
+    "ledger": {
+      "items": [
+        64448,
+        18348,
+        10793
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 16846,
+      "rounding": 0,
+      "sign": -1,
+      "printed": [
+        [
+          "Credit total",
+          -110435
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 179,
+    "sha256": "cc4e6bed23f362d0bf693f1f5ccf83e2749a416f582c657e0e00e5f23db11eea",
+    "pixels": "22ca3dc403bac1f1f82757eb37858f8137d8e3ea2dcc9b901f81bccf0f973581",
+    "distance": 41
+  },
+  {
+    "id": "INK-08-01",
+    "source": "Sand Prints",
+    "dataset": "india",
+    "condition": "cash_round",
+    "label": "1,502.00",
+    "ledger": {
+      "items": [
+        112361,
+        9992,
+        11713
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 16088,
+      "rounding": 46,
+      "sign": 1,
+      "printed": [
+        [
+          "CASH PAID",
+          150200
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 180,
+    "sha256": "6c837cb206b62eb45b257eb542175839c51dd6a1e4f8d01f6d71a5171e141d01",
+    "pixels": "37faa4cea8482803739a59ce842e683d3b127bda6bfcdacbaefd849e08015186",
+    "distance": 52
+  },
+  {
+    "id": "INK-08-02",
+    "source": "Sand Prints",
+    "dataset": "india",
+    "condition": "faded_round",
+    "label": "1,578.00",
+    "ledger": {
+      "items": [
+        122041,
+        11840,
+        7039
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 16910,
+      "rounding": -30,
+      "sign": 1,
+      "printed": [
+        [
+          "CASH PAID",
+          157800
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 181,
+    "sha256": "8e7bce70d8e3611dc20aa0764bdb0b5bcd87f235afe2b80ac4b2dca65e4b52b9",
+    "pixels": "551bc51f092cf186412f64d0faab13493216948292c870f6c8c66dd89d1ac3db",
+    "distance": 31
+  },
+  {
+    "id": "INK-08-03",
+    "source": "Sand Prints",
+    "dataset": "india",
+    "condition": "near_tender",
+    "label": "1,312.56",
+    "ledger": {
+      "items": [
+        116426,
+        4839,
+        11525
+      ],
+      "discount": 16598,
+      "fee": 1000,
+      "tax": 14064,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Invoice total",
+          131256
+        ],
+        [
+          "Cash tendered",
+          131305
+        ],
+        [
+          "Change due",
+          49
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 182,
+    "sha256": "7b0b92b0a09f189ddeed3e0c838372d6f0d0feca95d86fe58bb01896a03c4c71",
+    "pixels": "b6547cf70cc5f172480f8a8221225e426ea990c3812027308e0ac4929c2a9999",
+    "distance": 54
+  },
+  {
+    "id": "INK-08-04",
+    "source": "Sand Prints",
+    "dataset": "india",
+    "condition": "dual_cash",
+    "label": "1,435.92",
+    "ledger": {
+      "items": [
+        93078,
+        27842,
+        7288
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 15384,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Invoice total",
+          143592
+        ],
+        [
+          "Cash tendered",
+          80000
+        ],
+        [
+          "Cash tendered",
+          85000
+        ],
+        [
+          "Change due",
+          21408
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 183,
+    "sha256": "02af55435c1186cdfb546d79d1e6560b59448f3f3ccdaf62cede0a954027b30c",
+    "pixels": "afffda3ad2dda66d000ece3bf879d54edeab1954e32135b156a5bfb07049505f",
+    "distance": 43
+  },
+  {
+    "id": "INK-08-05",
+    "source": "Sand Prints",
+    "dataset": "india",
+    "condition": "duplicate_summary",
+    "label": "646.65",
+    "ledger": {
+      "items": [
+        33537,
+        28946,
+        3502
+      ],
+      "discount": 8248,
+      "fee": 0,
+      "tax": 6928,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Invoice total",
+          64665
+        ],
+        [
+          "Cash tendered",
+          70000
+        ],
+        [
+          "Change due",
+          5335
+        ],
+        [
+          "Cash summary",
+          70000
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 184,
+    "sha256": "46d71e8808220fc7e210e678c3a80eadf222cbfa47d72aa8a5badb6ec87b7608",
+    "pixels": "3372a47c12359bcb6bb5a30a0ab4e4e47a5b723a47993a58ca22f28e7a7357d9",
+    "distance": 46
+  },
+  {
+    "id": "INK-08-06",
+    "source": "Sand Prints",
+    "dataset": "india",
+    "condition": "balance",
+    "label": "1,677.39",
+    "ledger": {
+      "items": [
+        119594,
+        20547,
+        8926
+      ],
+      "discount": 0,
+      "fee": 700,
+      "tax": 17972,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Total",
+          167739
+        ],
+        [
+          "Settlement rounding",
+          -39
+        ],
+        [
+          "Balance",
+          167700
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 185,
+    "sha256": "a3c086553db739e60be2187a6b399357514c324d4434ab85d5b632b69fbebc4c",
+    "pixels": "cbe7a54cef25bd380bf81dcd9c30747a21fc2558ddc7389d9a315e449055143e",
+    "distance": 45
+  },
+  {
+    "id": "INK-08-07",
+    "source": "Sand Prints",
+    "dataset": "india",
+    "condition": "card_settlement",
+    "label": "308.60",
+    "ledger": {
+      "items": [
+        7559,
+        12993,
+        10938
+      ],
+      "discount": 3936,
+      "fee": 0,
+      "tax": 3306,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Invoice total",
+          30860
+        ],
+        [
+          "VISA (Completed)",
+          -30860
+        ],
+        [
+          "Balance",
+          0
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 186,
+    "sha256": "4257cacb78d4bf54c2fe3f0a55662e9b24e0191ec5ce444bd64fcfdc0afc264c",
+    "pixels": "ef727bfba11e35816dbd346da82d0ab9f168084bdedb2b5e8cc851ba503c6ca9",
+    "distance": 42
+  },
+  {
+    "id": "INK-08-08",
+    "source": "Sand Prints",
+    "dataset": "india",
+    "condition": "gift_cash",
+    "label": "1,438.99",
+    "ledger": {
+      "items": [
+        130402,
+        7578,
+        8855
+      ],
+      "discount": 18354,
+      "fee": 0,
+      "tax": 15418,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Invoice total",
+          143899
+        ],
+        [
+          "Cash paid",
+          82023
+        ],
+        [
+          "Gift card",
+          61876
+        ],
+        [
+          "Coupon savings",
+          18354
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 187,
+    "sha256": "56e349e15d88bbcbfd0c28b58c796e7d8c179c59f3f433e01c977921e096a91e",
+    "pixels": "ce37007b27f9502225bfae8b8721b288286cfe6305c3754651f868c62669a530",
+    "distance": 36
+  },
+  {
+    "id": "INK-08-09",
+    "source": "Sand Prints",
+    "dataset": "india",
+    "condition": "missing",
+    "label": null,
+    "ledger": {
+      "items": [
+        73247,
+        26151,
+        12042
+      ],
+      "discount": 0,
+      "fee": 1300,
+      "tax": 13528,
+      "rounding": 0,
+      "sign": 1,
+      "printed": []
+    },
+    "render_seed": 91827643,
+    "index": 188,
+    "sha256": "ce910528529964f35864924b1021a5d2849c7d57bf2def8f104239da03e9ed4f",
+    "pixels": "8fcdf50a9679fb13ad3556469a470f01b873238a4f83f737f6153a14148b42eb",
+    "distance": 47
+  },
+  {
+    "id": "INK-08-10",
+    "source": "Sand Prints",
+    "dataset": "india",
+    "condition": "missing_tax",
+    "label": null,
+    "ledger": {
+      "items": [
+        126697,
+        3133,
+        1841
+      ],
+      "discount": 0,
+      "fee": 0,
+      "tax": 15800,
+      "rounding": 0,
+      "sign": 1,
+      "printed": []
+    },
+    "render_seed": 91827643,
+    "index": 189,
+    "sha256": "1601b9a2ad9e90c206379ea1cace4448d9368427621bf826e592596bb10b3472",
+    "pixels": "007285768f0d686ed2773af9c25e81c8e412a4671a9f1b52d7677053bbd19471",
+    "distance": 30
+  },
+  {
+    "id": "INK-08-11",
+    "source": "Sand Prints",
+    "dataset": "india",
+    "condition": "zero",
+    "label": "0.00",
+    "ledger": {
+      "items": [
+        73108,
+        18046,
+        8204
+      ],
+      "discount": 99358,
+      "fee": 0,
+      "tax": 0,
+      "rounding": 0,
+      "sign": 1,
+      "printed": [
+        [
+          "Invoice total",
+          0
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 190,
+    "sha256": "797369894f9b16f80032f1f1159dc4008b505849fcd6323dbc3a1caf12c96cb5",
+    "pixels": "b3cece4d37009eb4bffed5f1dfdca43b25a819209367b3a1a4cf69e459599aad",
+    "distance": 32
+  },
+  {
+    "id": "INK-08-12",
+    "source": "Sand Prints",
+    "dataset": "india",
+    "condition": "refund",
+    "label": "-1,707.03",
+    "ledger": {
+      "items": [
+        132751,
+        16348,
+        1714
+      ],
+      "discount": 0,
+      "fee": 1600,
+      "tax": 18290,
+      "rounding": 0,
+      "sign": -1,
+      "printed": [
+        [
+          "Credit total",
+          -170703
+        ]
+      ]
+    },
+    "render_seed": 91827643,
+    "index": 191,
+    "sha256": "6cc5e823395dc2e91f56fcea0f4ac8cbe6a387e5c1fcf097ee8e49065ad19e9c",
+    "pixels": "4b6ffc36d2caa8dea46de72f00ac276ddcf712ec728a07cf3ba525ee98e31eb8",
+    "distance": 20
+  }
+]
