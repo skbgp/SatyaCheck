@@ -2,33 +2,33 @@ const cases = [
   {
     id: "INK-04-02", title: "Cash rounding", source: "Fictional Indian receipt",
     alt: "Receipt showing Total 850.22, Round off 0.22 minus, and Cash Paid 850.00.",
-    caption: "The printed total and the cash paid differ by 22 paise.",
-    finding: "The rounding row ends with a minus sign. Taking 0.22 off 850.22 gives 850.00. A separate Patram read confirms that amount on the cash paid row.",
+    caption: "Look for the tiny minus sign after the 22 paise.",
+    finding: "Patram picked the printed total. The minus sign tells us to take 22 paise off that amount. Patram checked the cash paid line separately and read the same ₹850.00, so SatyaCheck accepted it.",
   },
   {
     id: "INK-04-04", title: "Split payment", source: "Fictional Indian receipt",
     alt: "Receipt showing Net payable 1,085.72, cash tendered of 600 and 650, and change of 164.28.",
-    caption: "The customer used two cash payments and received change.",
-    finding: "The original answer was right. The two payments add up to 1,250.00. After subtracting 164.28 in change, the amount is 1,085.72. SatyaCheck still sent it to review.",
+    caption: "Two cash payments went in. Some change came back.",
+    finding: "Patram had the right answer here. Add ₹600 and ₹650, then take away ₹164.28 in change. That leaves ₹1,085.72. SatyaCheck asked for a second look, so this review could have been avoided.",
   },
   {
     id: "INK-01-10", title: "Missing amount", source: "Fictional Indian receipt",
     alt: "Receipt with a GST breakdown and no final amount payable.",
-    caption: "The page shows tax. It has no printed amount payable.",
-    finding: "The reads found the tax, but neither established an amount payable. SatyaCheck leaves the answer blank.",
+    caption: "There’s a GST breakdown at the bottom of this receipt.",
+    finding: "Patram could see the tax, but the receipt never says how much the customer paid. SatyaCheck left the answer blank.",
   },
   {
-    id: "WR-test-0242", title: "Tax mistaken for total", source: "WildReceipt · recorded reads",
+    id: "WR-test-0242", title: "The tax line", source: "WildReceipt · saved readings",
     fields: [["Subtotal", "661.00"], ["Tax label", "MVA-25%"], ["Tax amount", "132.20"]],
-    caption: "Only the saved model reads are shown for this benchmark receipt.",
-    finding: "Patram’s first read left the amount blank. The structured read labeled 132.20 as payable, and SatyaCheck accepted it. That number was the tax. The benchmark reference is 661.00.",
+    caption: "These are the lines Patram read from the receipt.",
+    finding: "This is one we got wrong. Patram’s first answer was blank. On another read, it copied 132.20 as the amount due. SatyaCheck accepted it even though it was the tax. The expected amount was 661.00.",
   },
 ];
 
 const el = (id) => document.getElementById(id);
 const write = (id, value) => { el(id).textContent = value; };
-const actions = { accept: "Accept", review: "Review", abstain: "Abstain" };
-const outcomes = { correct: "Matches the reference", wrong: "Silent error", review: "Sent to a person", abstain: "Left blank" };
+const actions = { accept: "Accepted", review: "Asked for review", abstain: "Left blank" };
+const outcomes = { correct: "SatyaCheck got it right", wrong: "SatyaCheck got it wrong", review: "No amount accepted", abstain: "No amount accepted" };
 const amount = (value) => value == null || value === "NONE" ? "Blank" : String(value);
 const percent = (value) => (100 * value).toFixed(2) + "%";
 
@@ -98,7 +98,7 @@ function select(receipt) {
     image.alt = receipt.alt;
     image.src = "assets/" + receipt.id + ".webp";
   }
-  write("progress", "The result will show Patram’s first answer, SatyaCheck’s decision and the reference amount.");
+  write("progress", "Check the receipt to see what Patram picked and what SatyaCheck did with it.");
 }
 
 for (const receipt of cases) {
@@ -114,10 +114,10 @@ select(current);
 
 function showCase(result, receipt) {
   write("baseline", amount(result.vanilla));
-  write("confidence", result.digitConfidence == null ? "" : "Lowest digit token " + percent(result.digitConfidence));
+  write("confidence", result.digitConfidence == null ? "" : "Lowest confidence on a digit: " + percent(result.digitConfidence));
   write("decision", actions[result.status]);
-  write("answer", result.answer == null ? "No amount returned" : amount(result.answer));
-  write("reference", amount(result.reference));
+  write("answer", result.answer == null ? "" : amount(result.answer));
+  write("reference", result.reference == null ? "No amount printed" : amount(result.reference));
   write("outcome", outcomes[result.outcome]);
   write("finding", receipt.finding);
   el("tokens").replaceChildren(...result.tokens.map((token) => {
@@ -128,10 +128,10 @@ function showCase(result, receipt) {
   function pretty(read) {
     try { return JSON.stringify(JSON.parse(read), null, 2); } catch { return read; }
   }
-  write("structured", pretty(result.structured ?? "No structured value returned"));
+  write("structured", pretty(result.structured ?? "Patram returned no fields."));
   el("reread").hidden = result.paymentRows == null;
   if (result.paymentRows != null) {
-    write("payment", pretty(result.paymentRows) + (result.confirmation == null ? "" : "\n\nSeparate read: " + result.confirmation));
+    write("payment", pretty(result.paymentRows) + (result.confirmation == null ? "" : "\n\nAmount from the separate read: " + result.confirmation));
   }
   el("result").hidden = false;
 }
@@ -146,13 +146,13 @@ el("run").addEventListener("click", async () => {
   const receipt = current;
   busy(true);
   el("result").hidden = true;
-  write("progress", worker ? "Checking the saved reads…" : "Loading the verifier. This can take a few seconds the first time.");
+  write("progress", worker ? "Checking the receipt…" : "Getting the checks ready. The first run takes a few seconds.");
   try {
     const result = await replay("case", receipt.id);
     showCase(result, receipt);
     write("progress", "");
   } catch (error) {
-    write("progress", "The replay couldn’t run. Try again, or open the source code for the saved results.");
+    write("progress", "The checks couldn’t run just now. Try again, or see the results in the write-up below.");
     console.error(error);
   } finally {
     busy(false);
@@ -163,7 +163,7 @@ el("run-study").addEventListener("click", async () => {
   busy(true);
   el("study-status").hidden = false;
   el("study-result").hidden = true;
-  write("study-status", "Replaying all 192 saved receipts…");
+  write("study-status", "Checking all 192 receipts…");
   try {
     const result = await replay("study");
     const rows = [["All 192", result.all], ["WildReceipt", result.wildreceipt], ["Indian stress set", result.india]];
@@ -180,10 +180,11 @@ el("run-study").addEventListener("click", async () => {
       }
       return row;
     }));
-    write("study-status", "Finished all 192 receipts.");
+    write("study-status", "Checked all 192 receipts.");
+    write("study-note", "The gains came from the fictional Indian receipts. On WildReceipt, both methods still let three wrong amounts through.");
     el("study-result").hidden = false;
   } catch (error) {
-    write("study-status", "The replay couldn’t run. Try again, or open the source code for the saved results.");
+    write("study-status", "The checks couldn’t run just now. Try again, or see the results in the write-up below.");
     console.error(error);
   } finally {
     busy(false);

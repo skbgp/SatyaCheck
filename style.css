@@ -1,5 +1,5 @@
 :root {
-  font-family: system-ui, sans-serif; color: #112f2b; background: #f3f5ed; line-height: 1.55;
+  font-family: system-ui, sans-serif; color: #112f2b; background: #f6f4ec; line-height: 1.55;
   --ink: #112f2b; --light-ink: #435d54; --rule: #d5dfd3; --green: #14654c; --mint: #d7eee1;
 }
 * {box-sizing: border-box;}
@@ -17,9 +17,11 @@ header {border-bottom: 1px solid var(--rule); background: #fbfcf8;}
 nav {display: flex; flex-wrap: wrap; gap: 20px; color: var(--green); font-size: .9rem; font-weight: 600;}
 .intro {padding-block: 46px 32px;}
 .eyebrow {font-size: .73rem; text-transform: uppercase; letter-spacing: .09em; font-weight: 750; margin: 0 0 6px; color: var(--green);}
-h1 {font-size: clamp(2rem, 5vw, 4rem); line-height: 1.04; letter-spacing: -.048em; margin: 6px 0 14px;}
+h1 {font-family: Georgia, serif; font-weight: 700; font-size: clamp(2.15rem, 5vw, 4.1rem); line-height: 1.07; letter-spacing: -.043em; margin: 7px 0 14px;}
 h2 {font-size: 1.35rem; letter-spacing: -.023em; line-height: 1.25; margin: 0;}
-.intro > p:last-child {max-width: 66ch; margin: 0; color: var(--light-ink);}
+.intro > p:not(.eyebrow) {max-width: 64ch; margin: 0; color: var(--light-ink);}
+.intro strong {font-variant-numeric: tabular-nums; color: var(--ink);}
+.intro > .intro-note {margin-top: 8px; font-size: .9rem;}
 .field-label {font-size: .8rem; font-weight: 720; color: var(--light-ink); margin-bottom: 8px;}
 .choices {display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 12px;}
 .choice {color: var(--ink); background: #fbfcf9; border: 1px solid var(--rule); min-height: 55px; border-radius: 9px; font-weight: 650; padding: 8px 12px; text-align: left;}
@@ -29,7 +31,7 @@ h2 {font-size: 1.35rem; letter-spacing: -.023em; line-height: 1.25; margin: 0;}
 .paper, .results, .study {background: #fff; border: 1px solid var(--rule); border-radius: 12px; padding: clamp(14px, 2vw, 24px);}
 .paper-heading, .results-heading, .study-head {display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
 .case-id {font-family: ui-monospace, monospace; font-size: .73rem; color: var(--light-ink); white-space: nowrap;}
-.receipt-view {display: grid; place-items: center; min-height: 235px; margin-top: 15px; background: #f3f2eb; border: 1px solid #e2e3d7; border-radius: 8px; padding: 10px;}
+.receipt-view {display: grid; place-items: center; min-height: 235px; margin-top: 15px; background: #f3f0e8; border: 1px solid #e2e3d7; border-radius: 8px; padding: 10px;}
 .receipt-view img {display: block; height: auto; width: 100%; max-height: 385px; object-fit: contain;}
 .receipt-view dl {width: 100%; margin: 0; padding: 12px; font-family: ui-monospace, monospace; font-size: .94rem;}
 .receipt-view dl div {display: flex; justify-content: space-between; gap: 10px; border-bottom: 1px solid #deded2; padding: 9px 0;}
@@ -56,6 +58,7 @@ pre {margin-top: 6px; max-height: 240px; overflow: auto; background: #0b2c24; pa
 .study {margin-top: 14px;}
 .study-head p {color: var(--light-ink); margin: 6px 0 0;}
 .table-wrap {overflow-x: auto;}
+.study-note {font-size: .92rem; margin: 14px 0 0; max-width: 65ch; color: var(--light-ink);}
 table {width: 100%; margin-top: 15px; border-collapse: collapse; font-size: .88rem; font-variant-numeric: tabular-nums;}
 caption {text-align: left; font-weight: 650; margin-bottom: 8px;}
 th, td {padding: 8px; border-bottom: 1px solid var(--rule); text-align: left;}
@@ -66,6 +69,7 @@ footer {padding-block: 24px 40px; display: flex; justify-content: space-between;
   .choices {grid-template-columns: repeat(2, 1fr);}
   .case-grid {grid-template-columns: 1fr;}
   .intro {padding-block: 32px 24px;}
+  .study-head {flex-wrap: wrap;}
 }
 @media (max-width: 375px) {
   .wrap {width: calc(100% - 24px);}
